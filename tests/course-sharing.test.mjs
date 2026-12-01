@@ -18,10 +18,10 @@ test('links de curso e WhatsApp usam URLs absolutas sem hash', () => {
   for (const id of ['../admin', '<script>', 'bad/id', '']) assert.throws(() => courseShareUrl(id));
 });
 
-test('build gera HTML público e metadados completos para os sete cursos', async () => {
+test('build gera HTML público e metadados completos para cada curso do catálogo', async () => {
   const directory = await mkdtemp(join(tmpdir(), 'aiflix-sharing-'));
   try {
-    assert.equal(await generateCoursePages(catalog, directory), 7);
+    assert.equal(await generateCoursePages(catalog, directory), catalog.courses.length);
     for (const course of catalog.courses) {
       const html = await readFile(join(directory, course.id, 'index.html'), 'utf8');
       assert.ok(html.includes(`<meta property="og:url" content="${courseShareUrl(course.id)}">`));

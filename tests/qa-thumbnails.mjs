@@ -19,10 +19,10 @@ try {
       return images.length === expected && images.every(image => image.complete && image.naturalWidth > 0);
     }, catalog.courses.length);
     const state = await images.evaluateAll(nodes => nodes.map(image => ({ loading: image.loading, width: image.naturalWidth, height: image.naturalHeight })));
-    assert.equal(state.length, 7);
+    assert.equal(state.length, catalog.courses.length);
     assert.ok(state.every(image => image.loading === 'eager' && image.width === 1200 && image.height === 630));
     assert.equal(await page.evaluate(() => scrollY), 0);
-    console.log(width + 'px: sete capas carregadas antes de rolar, sem imagens ausentes.');
+    console.log(`${width}px: ${state.length} capas carregadas antes de rolar, sem imagens ausentes.`);
     await page.close();
   }
 } finally {

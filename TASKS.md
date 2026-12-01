@@ -335,3 +335,18 @@ YT-RANK — Estado atual: a conexão da primeira conta permitiu leitura real do 
 
 
 
+## Cursos de LangChain, LangGraph e LangSmith — 30/11/2026
+
+| ID | Requisito | Status | Agente responsável | Dependência | Evidência |
+|---|---|---|---|---|---|
+| LANG-01 | Escrever uma história de usuário para três cursos independentes | Concluída | devsquad-po (redigiu); root (registrou) | Pedido de Igor e PRD | [Spec 001 v1](specs/001-cursos-langchain-langgraph-langsmith-v1.md) |
+| LANG-02 | Coordenar a entrega dos três cursos independentes no IAFLIX | Concluída localmente | devsquad-lead (executou) | LANG-01 | LANG-03 a LANG-09. QA e revisão aprovados |
+| LANG-03 | Definir contrato de cadastro dos três cursos | Análise concluída | devsquad-architect (executou) | LANG-01 | Usar `public/data/catalog.json` com IDs estáveis propostos `langchain`, `langgraph` e `langsmith`. Vincular a `tracks[id=devs].courseIds` e preservar os demais vínculos. Preencher objetivo, módulos, aulas e autoria conforme o validador existente |
+| LANG-04 | Curar aulas de LangChain | Concluída | devsquad-architect (executou a curadoria) | LANG-01 | Dois vídeos públicos e incorporáveis, VakUALskhyc e vzJOAnwIokM |
+| LANG-05 | Curar aulas de LangGraph | Concluída | Agente de curadoria (executou) | LANG-01 | Três vídeos públicos e incorporáveis, 4iYOJ6gyQV4, 5xS_u8u5NQw e jbDkfh7XYFA |
+| LANG-06 | Curar aulas de LangSmith | Concluída | Agente de curadoria (executou) | LANG-01 | Três vídeos públicos e incorporáveis, KPcEhLoh-Wc, eOGuaxHR2sI e TyxwaLr89V4 |
+| LANG-07 | Cadastrar os cursos e vincular à trilha IA para Devs | Concluída localmente | devsquad-frontend (executou) | LANG-03 e curadoria verificada do curso correspondente (LANG-04, LANG-05 ou LANG-06) | Catálogo válido, três cursos, seis módulos, oito aulas e seis capas. Build local gerou 10 páginas |
+| LANG-08 | Validar os critérios de aceite | Aprovada localmente | devsquad-qa (executou) | LANG-07 | 34/34 testes, 123/123 verificações de navegador, 10 capas em 390 e 1440 px. Confirmados cards, acesso direto, autoria e fallback. Reprodução real 8/8 no Chrome a 1440 × 900, com avanço de mais de um segundo por vídeo |
+| LANG-09 | Revisar cadastro e evidências de QA | Aprovada localmente | devsquad-reviewer (executou) | LANG-08 | Catálogo válido, entradas anteriores idênticas às do checkout externo, seis capas 1200 × 630 e 34/34 testes |
+
+Em 01/12/2026, a curadoria confirmou título, autoria, duração e link original dos oito vídeos, além de `playabilityStatus=OK` e `playableInEmbed=true` nas páginas públicas do YouTube. Sete aulas estão em inglês e uma em português do Brasil. Os metadados completos constam em `public/data/catalog.json`. A evidência do YouTube confirma a elegibilidade de incorporação. QA confirmou reprodução no IAFLIX local. O Tech Lead também verificou e incluiu o guia independente da oficina de LangGraph após a revisão. O guia cita o vídeo original e os 34 testes passaram após a inclusão. Publicação não executada.

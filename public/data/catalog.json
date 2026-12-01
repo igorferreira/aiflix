@@ -971,6 +971,151 @@
         }
       ],
       "cover": "assets/images/course-agentes-ia.png"
+    },
+    {
+      "id": "langchain",
+      "title": "LangChain",
+      "description": "Aprenda a combinar modelos e ferramentas e a construir agentes com LangChain v1. Curadoria IAFLIX com aulas em inglês.",
+      "modules": [
+        {
+          "id": "langchain-fundamentos",
+          "title": "Fundamentos do LangChain v1",
+          "lessons": [
+            {
+              "id": "langchain-v1-primeiro-agente",
+              "title": "LangChain V1 Tutorial: Build AI Agents Step-by-Step",
+              "description": "Aula em inglês. Apresenta a versão 1 e conduz a criação de um primeiro agente.",
+              "durationSeconds": 1844,
+              "youtubeUrl": "https://www.youtube.com/watch?v=VakUALskhyc",
+              "materials": [],
+              "author": "Siddhardhan",
+              "authorUrl": "https://www.youtube.com/@Siddhardhan"
+            }
+          ]
+        },
+        {
+          "id": "langchain-oficina",
+          "title": "Oficina prática com agentes",
+          "lessons": [
+            {
+              "id": "langchain-v1-oficina",
+              "title": "Updated Langchain Version V1 Crash Course- Build Autonomous Agents",
+              "description": "Aula em inglês. Desenvolve agentes com LangChain v1 em uma oficina prática.",
+              "durationSeconds": 9149,
+              "youtubeUrl": "https://www.youtube.com/watch?v=vzJOAnwIokM",
+              "materials": [],
+              "author": "Krish Naik",
+              "authorUrl": "https://www.youtube.com/@krishnaik06"
+            }
+          ]
+        }
+      ],
+      "cover": "assets/images/course-langchain.png"
+    },
+    {
+      "id": "langgraph",
+      "title": "LangGraph",
+      "description": "Modele fluxos com estado, nós e decisões usando LangGraph. Curadoria IAFLIX com aulas em português e inglês.",
+      "modules": [
+        {
+          "id": "langgraph-fundamentos",
+          "title": "Nós, arestas e estado",
+          "lessons": [
+            {
+              "id": "langgraph-introducao",
+              "title": "LangGraph explained in 1 minute",
+              "description": "Aula em inglês. Apresenta os componentes de um grafo e seu estado compartilhado.",
+              "durationSeconds": 99,
+              "youtubeUrl": "https://www.youtube.com/watch?v=4iYOJ6gyQV4",
+              "materials": [],
+              "author": "LangChain",
+              "authorUrl": "https://www.youtube.com/@LangChain"
+            },
+            {
+              "id": "langgraph-grafo-python",
+              "title": "LangGraph: Entenda Graphs, Nodes, Edges e State com Python (Aula 2)",
+              "description": "Aula em português do Brasil. Mostra como construir um grafo e adicionar ramificações condicionais em Python.",
+              "durationSeconds": 3166,
+              "youtubeUrl": "https://www.youtube.com/watch?v=5xS_u8u5NQw",
+              "materials": [],
+              "author": "Otávio Miranda",
+              "authorUrl": "https://www.youtube.com/@otaviomiranda"
+            }
+          ]
+        },
+        {
+          "id": "langgraph-implementacao",
+          "title": "Implementação de fluxos",
+          "lessons": [
+            {
+              "id": "langgraph-oficina",
+              "title": "Ultimate LangGraph Crash Course 2026 (Step-By-Step)",
+              "description": "Aula em inglês. Explora roteamento, uso de ferramentas e memória em exemplos práticos.",
+              "durationSeconds": 8230,
+              "youtubeUrl": "https://www.youtube.com/watch?v=jbDkfh7XYFA",
+              "materials": [
+                {
+                  "title": "Guia complementar independente da oficina (em inglês)",
+                  "url": "https://ahseneremmouche.github.io/video-guides/langGraph/index.html"
+                }
+              ],
+              "author": "AI Career Lab",
+              "authorUrl": "https://www.youtube.com/@AI_Career_Lab"
+            }
+          ]
+        }
+      ],
+      "cover": "assets/images/course-langgraph.png"
+    },
+    {
+      "id": "langsmith",
+      "title": "LangSmith",
+      "description": "Acompanhe execuções de aplicações de IA e avalie seus resultados com LangSmith. Curadoria IAFLIX com aulas em inglês.",
+      "modules": [
+        {
+          "id": "langsmith-rastreamento",
+          "title": "Rastreamento de execuções",
+          "lessons": [
+            {
+              "id": "langsmith-introducao",
+              "title": "LangSmith explained in 5 minutes",
+              "description": "Aula em inglês. Apresenta o rastreamento e a avaliação de aplicações de IA.",
+              "durationSeconds": 332,
+              "youtubeUrl": "https://www.youtube.com/watch?v=KPcEhLoh-Wc",
+              "materials": [],
+              "author": "LangChain",
+              "authorUrl": "https://www.youtube.com/@LangChain"
+            },
+            {
+              "id": "langsmith-tracing",
+              "title": "What is Tracing? | Introduction to LangSmith (2/12)",
+              "description": "Aula em inglês. Mostra como ler um rastreamento para localizar problemas em uma execução.",
+              "durationSeconds": 612,
+              "youtubeUrl": "https://www.youtube.com/watch?v=eOGuaxHR2sI",
+              "materials": [],
+              "author": "LangChain",
+              "authorUrl": "https://www.youtube.com/@LangChain"
+            }
+          ]
+        },
+        {
+          "id": "langsmith-avaliacao",
+          "title": "Conjuntos de dados e avaliações",
+          "lessons": [
+            {
+              "id": "langsmith-avaliacoes-offline",
+              "title": "Datasets and Offline Evaluations | Introduction to LangSmith (4/12)",
+              "description": "Aula em inglês. Mostra como montar conjuntos de dados de referência e usar avaliações offline.",
+              "durationSeconds": 521,
+              "youtubeUrl": "https://www.youtube.com/watch?v=TyxwaLr89V4",
+              "materials": [],
+              "author": "LangChain",
+              "authorUrl": "https://www.youtube.com/@LangChain"
+            }
+          ]
+        }
+      ],
+      "cover": "assets/images/course-langsmith.png"
     }
   ],
   "tracks": [
@@ -1013,7 +1158,10 @@
       "description": "IA aplicada ao desenvolvimento de software.",
       "courseIds": [
         "regressao-linear",
-        "arvore-decisao"
+        "arvore-decisao",
+        "langchain",
+        "langgraph",
+        "langsmith"
       ]
     },
     {

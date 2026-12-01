@@ -52,16 +52,42 @@ try {
  conflict=false;await ap.getByRole('button',{name:'Publicar caminho',exact:true}).click();await ap.getByText('Caminho publicado. A versão pública já pode ser consultada.',{exact:true}).waitFor();ok(published,'UI chama publicar após salvar');
  for(const width of [320,768,1440]){await ap.setViewportSize({width,height:900});ok(await ap.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`admin overflow ${width}`)}
  await admin.close();
- const real=await browser.newContext();await real.route('https://www.youtube.com/**',route=>route.abort());const realPage=await real.newPage();await realPage.goto(base);await realPage.getByRole('heading',{name:'Todos os cursos',exact:true}).waitFor();ok(await realPage.getByRole('region',{name:'Cursos: Todos os cursos',exact:true}).locator('.course-card').count()===7,'catálogo real contém sete cursos');
+ const real=await browser.newContext();await real.route('https://www.youtube.com/**',route=>route.abort());const realPage=await real.newPage();await realPage.goto(base);await realPage.getByRole('heading',{name:'Todos os cursos',exact:true}).waitFor();
  const realCatalog=await (await realPage.request.get(`${base}/data/catalog.json`)).json();
- ok(realCatalog.courses.filter(course=>course.status!=='preparing'&&course.modules.length>0).length===7,'sete cursos reais com aulas publicados');
+ ok(await realPage.getByRole('region',{name:'Cursos: Todos os cursos',exact:true}).locator('.course-card').count()===realCatalog.courses.length,'home exibe todos os cursos do catálogo');
+ const devCourses=realCatalog.tracks.find(track=>track.id==='devs').courseIds;
+ for(const id of ['langchain','langgraph','langsmith']){
+  const course=realCatalog.courses.find(course=>course.id===id);
+  ok(devCourses.includes(id)&&course?.status!=='preparing'&&course?.modules.some(module=>module.lessons.length>0),`curso ${id} disponível na trilha IA para Devs`);
+ }
  ok(Array.isArray(realCatalog.creators)&&realCatalog.creators.length===10,'dez canais de YouTubers indicados publicados');
  for(const width of [320,768,1440]){
   await realPage.setViewportSize({width,height:900});await realPage.goto(base);await realPage.getByRole('link',{name:'Assistir agora',exact:true}).waitFor();
   ok(await realPage.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`home real com capas sem overflow ${width}`);
-  const images=realPage.getByRole('region',{name:'Cursos: Todos os cursos',exact:true}).locator('img.cover');ok(await images.count()===7,`sete capas reais ${width}`);
+  const images=realPage.getByRole('region',{name:'Cursos: Todos os cursos',exact:true}).locator('img.cover');ok(await images.count()===realCatalog.courses.length,`capas do catálogo real ${width}`);
   for(const image of await images.all()){await image.scrollIntoViewIfNeeded();await realPage.waitForFunction(el=>el.complete&&el.naturalWidth>0,await image.elementHandle());const box=await image.boundingBox();ok(Math.abs(box.width/box.height-16/9)<.03,`capa real16:9 ${width}`)}
   await realPage.getByRole('link',{name:'Assistir agora',exact:true}).focus();await realPage.keyboard.press('Enter');await realPage.locator('iframe.player').waitFor();ok(realPage.url().endsWith('#/curso/introducao-ia/aula/introducao-ia-aula'),`CTA real abre aula ${width}`);
+ }
+ for(const id of ['langchain','langgraph','langsmith']){
+  const course=realCatalog.courses.find(course=>course.id===id);
+  await realPage.goto(base);
+  const track=realPage.getByRole('region',{name:'Cursos: IA para Devs',exact:true});
+  await track.getByRole('link',{name:course.title,exact:true}).click();
+  await realPage.getByRole('heading',{name:course.title,level:1,exact:true}).waitFor();
+  ok(realPage.url().endsWith(`#/curso/${id}`),`card abre o curso ${id}`);
+  const landing=await realPage.request.get(`${base}/cursos/${id}/`);
+  ok(landing.ok()&&(await landing.text()).includes(`href="/#/curso/${id}"`),`página direta abre o curso ${id}`);
+  for(const lesson of course.modules.flatMap(module=>module.lessons)){
+   await realPage.getByRole('link',{name:lesson.title,exact:true}).click();
+   const player=realPage.locator('iframe.player');
+   const videoId=new URL(lesson.youtubeUrl).searchParams.get('v');
+   await realPage.locator(`iframe.player[src="https://www.youtube.com/embed/${videoId}"]`).waitFor();
+   ok(await player.getAttribute('title')===`Aula: ${lesson.title}`,`iframe correto e rotulado para ${lesson.id}`);
+   const attribution=realPage.locator('.video-footer-attribution');
+   ok((await attribution.innerText()).includes(lesson.author),`autor visível em ${lesson.id}`);
+   ok(await attribution.locator('.channel-link').getAttribute('href')===lesson.authorUrl,`canal original em ${lesson.id}`);
+   ok(await attribution.getByRole('link',{name:'Abrir no YouTube (nova aba)'}).getAttribute('href')===lesson.youtubeUrl,`link original disponível com iframe bloqueado em ${lesson.id}`);
+  }
  }
  await realPage.goto(base);await realPage.getByRole('link',{name:'Introdução à inteligência artificial',exact:true}).first().waitFor();await realPage.getByRole('link',{name:'Introdução à inteligência artificial',exact:true}).first().click();await realPage.getByRole('heading',{name:'Introdução à inteligência artificial',level:1,exact:true}).waitFor();ok((await realPage.locator('main').innerText()).includes('Curadoria IAFLIX: aula externa de Diogo Cortiz'),'autoria real visível');checks++;await realPage.goto(`${base}/#/admin`);await realPage.getByText('Administração ainda não configurada.',{exact:true}).waitFor();checks++;await real.close();
  console.log(JSON.stringify({result:'PASS',checks,scope:'UI com fixtures isoladas e API administrativa interceptada; não comprova persistência server-side, reprodução YouTube ou produção'}));
