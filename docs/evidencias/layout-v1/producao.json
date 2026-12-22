@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-22",
+  "commit": "3eb9b6bf9d8c96c953cbdf83e644296271f8382f",
+  "deployment": "dpl_BgLxwnTz8VCiEoBbnH8TJj8H8cHG",
+  "url": "https://iaflix.vercel.app",
+  "desktop": {
+    "width": 1440,
+    "results": [
+      {
+        "id": "introducao-ia",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false,
+        "staticList": true
+      },
+      {
+        "id": "regressao-linear",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false,
+        "staticList": true
+      },
+      {
+        "id": "arvore-decisao",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false,
+        "staticList": true
+      },
+      {
+        "id": "harness",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false,
+        "staticList": true
+      },
+      {
+        "id": "gerencia-contexto",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false,
+        "staticList": true
+      },
+      {
+        "id": "memoria-ia",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false,
+        "staticList": true
+      },
+      {
+        "id": "agentes-ia",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false,
+        "staticList": true
+      },
+      {
+        "id": "langchain",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false,
+        "staticList": true
+      },
+      {
+        "id": "langgraph",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false,
+        "staticList": true
+      },
+      {
+        "id": "langsmith",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false,
+        "staticList": true
+      },
+      {
+        "id": "forward-deployed-engineer",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false,
+        "staticList": true
+      }
+    ]
+  },
+  "mobile": {
+    "width": 375,
+    "results": [
+      {
+        "id": "introducao-ia",
+        "cover": true,
+        "minLinkHeight": 72,
+        "overflow": false
+      },
+      {
+        "id": "regressao-linear",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false
+      },
+      {
+        "id": "arvore-decisao",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false
+      },
+      {
+        "id": "harness",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false
+      },
+      {
+        "id": "gerencia-contexto",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false
+      },
+      {
+        "id": "memoria-ia",
+        "cover": true,
+        "minLinkHeight": 72,
+        "overflow": false
+      },
+      {
+        "id": "agentes-ia",
+        "cover": true,
+        "minLinkHeight": 72,
+        "overflow": false
+      },
+      {
+        "id": "langchain",
+        "cover": true,
+        "minLinkHeight": 72,
+        "overflow": false
+      },
+      {
+        "id": "langgraph",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false
+      },
+      {
+        "id": "langsmith",
+        "cover": true,
+        "minLinkHeight": 48,
+        "overflow": false
+      },
+      {
+        "id": "forward-deployed-engineer",
+        "cover": true,
+        "minLinkHeight": 72,
+        "overflow": false
+      }
+    ]
+  }
+}

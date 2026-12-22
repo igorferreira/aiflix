@@ -10,4 +10,4 @@ Pedido ampliado: ajustar espaçamento entre links em todas as páginas dos curso
 
 Validação ampliada: as 11 páginas SPA e suas 11 versões compartilháveis foram verificadas em 390 e 1440 px; todos os links de aula têm ao menos 44 px e nenhuma página apresenta overflow horizontal.
 
-Publicação e verificação remota em execução.
+Publicado: commit 3eb9b6b, implantação dpl_BgLxwnTz8VCiEoBbnH8TJj8H8cHG em READY e alias https://iaflix.vercel.app atualizado. Os 11 cursos foram abertos em produção em 375 e 1440 px: todas as capas carregaram, links de aula mediram no mínimo 48 px e nenhuma página apresentou overflow horizontal. As 11 páginas estáticas também retornaram a classe compartilhada de espaçamento. Evidências em docs/evidencias/layout-v1/. Validação de celular por viewport de navegador, sem aparelho físico.
