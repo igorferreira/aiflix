@@ -93,6 +93,7 @@ try {
    await realPage.locator('.course-about summary').click();
   }
 
+  ok((await realPage.locator('.lesson-list a').first().boundingBox()).height>=44,`link de aula acessível por toque ${id}`);
   const landing=await realPage.request.get(`${base}/cursos/${id}/`);
   ok(landing.ok()&&(await landing.text()).includes(`href="/#/curso/${id}"`),`página direta abre o curso ${id}`);
   for(const lesson of course.modules.flatMap(module=>module.lessons)){

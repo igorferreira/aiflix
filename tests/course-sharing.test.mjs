@@ -85,6 +85,7 @@ test('todos os cursos usam artes distintas do catálogo em PNG de 1200 por 630',
     assert.equal(course.cover, `assets/images/course-${course.id}-v3.png`);
     images.add(png.toString('base64'));
     assert.ok(renderCoursePage(course).includes('src="/' + course.cover + '"'));
+    assert.ok(renderCoursePage(course).includes('class="lesson-list"'));
   }
   assert.equal(images.size, catalog.courses.length);
 });

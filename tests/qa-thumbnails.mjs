@@ -23,6 +23,16 @@ try {
     assert.ok(state.every(image => image.loading === 'eager' && image.width === 1200 && image.height === 630));
     assert.equal(await page.evaluate(() => scrollY), 0);
     console.log(`${width}px: ${state.length} capas carregadas antes de rolar, sem imagens ausentes.`);
+    for (const course of catalog.courses) {
+      for (const route of ['/#/curso/' + course.id, '/cursos/' + course.id + '/']) {
+        await page.goto('http://127.0.0.1:' + server.address().port + route);
+        await page.locator('.lesson-list a').first().waitFor();
+        const sizes = await page.locator('.lesson-list a').evaluateAll(links => links.map(link => link.getBoundingClientRect().height));
+        assert.ok(sizes.every(height => height >= 44), 'Área de toque: ' + route);
+        assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Overflow: ' + route);
+      }
+    }
+    console.log(`${width}px: links e largura conferidos nas ${catalog.courses.length} páginas de curso e suas versões compartilháveis.`);
     await page.close();
   }
 } finally {

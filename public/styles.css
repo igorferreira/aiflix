@@ -160,3 +160,13 @@ main h1[tabindex="-1"]:focus { outline: none; }
 .course-overview-layout { display: block; margin-top: 24px; }
 .course-overview-layout .lesson-list { max-width: 900px; }
 @media (max-width: 700px) { .course-intro-with-cover { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
+
+/* Comfortable link targets across course overviews, lessons and shared pages. */
+.back-link { display: inline-flex; align-items: center; min-height: 44px; }
+.share-actions { gap: 12px 16px; }
+.share-actions .direct-course-link { display: inline-flex; align-items: center; min-height: 44px; padding: 12px; }
+.lesson-list li { padding: 12px 8px; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
+.lesson-list li > a { display: block; min-height: 44px; padding-block: 12px; line-height: 1.5; }
+.lesson-list .lesson-owner { margin-top: 6px; line-height: 1.5; }
+.video-footer-attribution a { display: inline-flex; align-items: center; min-height: 44px; }
+.course-layout aside > h3 { margin-top: 28px; }
