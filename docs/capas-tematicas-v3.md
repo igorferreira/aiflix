@@ -8,4 +8,4 @@ Mapeamento e hashes: `capas-tematicas-v3.json`. As capas PNG e imagens sociais J
 
 Validação: 35 testes automatizados; build de 11 páginas; 11 capas carregadas antes de rolar em 390 e 1440 px. Teste verifica dimensões, formatos, correspondência com o catálogo e conteúdo binário distinto nas 11 capas. Imagens sociais abaixo de 600 KB. Nenhuma aula, ID de progresso, ordem, player ou administração foi alterada.
 
-Publicação remota será conferida após o push. Prévia dentro de conversas reais do WhatsApp/LinkedIn não foi testada; essas plataformas controlam seu cache.
+Publicado em https://iaflix.vercel.app: commit de produto 4c1d529; implantação dpl_4xRCzwVFwFfVXRUzjCTjW3AQ9k5R em READY. Conferidos via HTTP os hashes de 22 arquivos públicos e as referências v3 nas 11 páginas, além do catálogo. Evidência: capas-tematicas-v3-producao.json. Prévia dentro de conversas reais do WhatsApp/LinkedIn não foi testada; essas plataformas controlam seu cache.

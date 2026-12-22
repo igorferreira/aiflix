@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-22",
+  "url": "https://iaflix.vercel.app/",
+  "commit": "4c1d5297d8b7ec072e1805ebf6ded2410e8e4bd9",
+  "deployment": "dpl_4xRCzwVFwFfVXRUzjCTjW3AQ9k5R",
+  "result": "PASS",
+  "verifiedCourses": [
+    "introducao-ia",
+    "regressao-linear",
+    "arvore-decisao",
+    "harness",
+    "gerencia-contexto",
+    "memoria-ia",
+    "agentes-ia",
+    "langchain",
+    "langgraph",
+    "langsmith",
+    "forward-deployed-engineer"
+  ],
+  "matchingAssetHashes": 22,
+  "coursePagesWithV3Metadata": 11
+}
