@@ -15,6 +15,7 @@ Status: `concluída` exige evidência; `em andamento` identifica execução real
 
 | ID | Pedido / tarefa | Status | Agente responsável / executor | Dependência e evidência |
 |---|---|---|---|---|
+| LAYOUT-04 | Corrigir layout do curso: capa e ação principal visíveis antes da descrição longa; validar e publicar | em andamento | Codex / root (executor) | Pedido de 22/12/2026; revisão da página FDE em desktop e celular |
 | CAPAS-03 | Publicar 11 artes temáticas diferentes nos cursos e compartilhamento, commit e push | concluída e publicada | Codex / root (executor) | 4c1d529; 35 testes; capas em 390/1440 px; 22 hashes públicos e 11 páginas conferidos; docs/capas-tematicas-v3-producao.json |
 | UX-FDE-PUB-01 | Publicar FDE, substituir carrosséis por grade vertical e criar todas as capas; commit e push | concluída e publicada | Codex / root (executor) | Autorização de 22/12/2026; ADR 0007; 35 testes e 227 checks; a7e3889; deploy READY e alias conferido; docs/publicacao-fde-2026-12-22.md |
 | FDE-01 | Curar 16 vídeos e preparar curso FDE independente em rascunho isolado; validar localmente sem publicação | concluída (rascunho local; sem publicação) | Codex / root (executor) | drafts/fde-v1/README.md e CURADORIA.md; 16 reproduções com avanço, 35 testes, build isolado, progresso e 1440/375 px; catálogo original preservado por SHA-256; revisão baseada em descrições e capítulos |

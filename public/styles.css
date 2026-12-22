@@ -146,3 +146,17 @@ main h1[tabindex="-1"]:focus { outline: none; }
   margin-block: 6px;
 }
 
+
+/* Course cover and primary action precede the full description. */
+.course-intro { margin-block: 24px; }
+.course-intro-with-cover { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 28px; align-items: center; }
+.course-intro .course-overview-cover { aspect-ratio: 1200 / 630; max-width: none; height: auto; }
+.course-summary { min-width: 0; }
+.course-summary > .meta { margin-top: 0; }
+.course-summary .share-actions { margin: 16px 0 0; }
+.course-about { margin-block: 18px; }
+.course-about summary { cursor: pointer; padding-block: 10px; min-height: 44px; color: var(--accent); }
+.course-about p { margin-bottom: 0; }
+.course-overview-layout { display: block; margin-top: 24px; }
+.course-overview-layout .lesson-list { max-width: 900px; }
+@media (max-width: 700px) { .course-intro-with-cover { grid-template-columns: minmax(0, 1fr); gap: 20px; } }

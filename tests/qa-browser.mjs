@@ -78,6 +78,21 @@ try {
   await track.getByRole('link',{name:course.title,exact:true}).click();
   await realPage.getByRole('heading',{name:course.title,level:1,exact:true}).waitFor();
   ok(realPage.url().endsWith(`#/curso/${id}`),`card abre o curso ${id}`);
+  if(id==='forward-deployed-engineer'){
+   for(const width of [320,375,1440]){
+    await realPage.setViewportSize({width,height:900});
+    const cover=realPage.locator('.course-intro img');
+    await realPage.waitForFunction(()=>document.querySelector('.course-intro img')?.naturalWidth===1200);
+    ok((await cover.boundingBox()).y<900,`capa FDE no início ${width}`);
+    const watch=await realPage.getByRole('link',{name:'Assistir à primeira aula',exact:true}).boundingBox();
+    ok(watch.y+watch.height<900,`ação de assistir visível ${width}`);
+    ok(await realPage.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`curso sem overflow ${width}`);
+   }
+   await realPage.locator('.course-about summary').click();
+   ok(await realPage.locator('.course-about p').isVisible(),'descrição completa acessível');
+   await realPage.locator('.course-about summary').click();
+  }
+
   const landing=await realPage.request.get(`${base}/cursos/${id}/`);
   ok(landing.ok()&&(await landing.text()).includes(`href="/#/curso/${id}"`),`página direta abre o curso ${id}`);
   for(const lesson of course.modules.flatMap(module=>module.lessons)){
@@ -92,6 +107,6 @@ try {
    ok(await attribution.getByRole('link',{name:'Abrir no YouTube (nova aba)'}).getAttribute('href')===lesson.youtubeUrl,`link original disponível com iframe bloqueado em ${lesson.id}`);
   }
  }
- await realPage.goto(base);await realPage.getByRole('link',{name:'Introdução à inteligência artificial',exact:true}).first().waitFor();await realPage.getByRole('link',{name:'Introdução à inteligência artificial',exact:true}).first().click();await realPage.getByRole('heading',{name:'Introdução à inteligência artificial',level:1,exact:true}).waitFor();ok((await realPage.locator('main').innerText()).includes('Curadoria IAFLIX: aula externa de Diogo Cortiz'),'autoria real visível');checks++;await realPage.goto(`${base}/#/admin`);await realPage.getByText('Administração ainda não configurada.',{exact:true}).waitFor();checks++;await real.close();
+ await realPage.goto(base);await realPage.getByRole('link',{name:'Introdução à inteligência artificial',exact:true}).first().waitFor();await realPage.getByRole('link',{name:'Introdução à inteligência artificial',exact:true}).first().click();await realPage.getByRole('heading',{name:'Introdução à inteligência artificial',level:1,exact:true}).waitFor();await realPage.locator('.course-about summary').click();ok((await realPage.locator('main').innerText()).includes('Curadoria IAFLIX: aula externa de Diogo Cortiz'),'autoria real visível');checks++;await realPage.goto(`${base}/#/admin`);await realPage.getByText('Administração ainda não configurada.',{exact:true}).waitFor();checks++;await real.close();
  console.log(JSON.stringify({result:'PASS',checks,scope:'UI com fixtures isoladas e API administrativa interceptada; não comprova persistência server-side, reprodução YouTube ou produção'}));
 } finally {await browser.close()}

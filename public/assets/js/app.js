@@ -128,15 +128,23 @@ function courseView(course, lesson) {
   back.className = 'back-link';
   main.append(back);
   heading(course.title);
-  main.append(el('p', course.description), shareActions(course));
+  const intro = el('div', undefined, 'course-intro');
+  if (!lesson && course.cover) {
+    intro.classList.add('course-intro-with-cover');
+    const cover = el('img'); cover.src = course.cover; cover.alt = ''; cover.className = 'course-overview-cover'; cover.width = 1200; cover.height = 630;
+    intro.append(cover);
+  }
+  const summary = el('div', undefined, 'course-summary');
+  const about = el('details', undefined, 'course-about');
+  about.append(el('summary', 'Sobre este curso'), el('p', course.description));
+  if (!lesson && course.status !== 'preparing') {
+    const list = lessons(course);
+    summary.append(el('p', `${list.length} aulas · ${duration(list.reduce((total, item) => total + item.durationSeconds, 0))} · Acesso gratuito`, 'meta'));
+    const watch = link('Assistir à primeira aula', `#/curso/${course.id}/aula/${list[0].id}`); watch.className = 'button primary';
+    summary.append(watch);
+  }
+  summary.append(about, shareActions(course)); intro.append(summary); main.append(intro);
   if (course.status === 'preparing') {
-    if (course.cover) {
-      const cover = el('img');
-      cover.src = course.cover;
-      cover.alt = '';
-      cover.className = 'course-overview-cover';
-      main.append(cover);
-    }
     main.append(el('p', 'Vídeos em preparação. Este curso ainda não tem aulas disponíveis.', 'notice'));
     return;
   }
@@ -175,14 +183,6 @@ function courseView(course, lesson) {
     updateToggle(); const actions = el('div', undefined, 'actions'); actions.append(toggle); content.append(actions, warning);
     if (lesson.materials.length) { content.append(el('h3', 'Materiais complementares')); const list = el('ul'); lesson.materials.forEach(material => { const item = el('li'); const a = link(`${material.title} (nova aba)`, material.url); a.target = '_blank'; a.rel = 'noopener noreferrer'; item.append(a); list.append(item); }); content.append(list); }
     const note = el('p', 'Conclusão manual salva neste navegador. A reprodução não marca a aula automaticamente. ', 'meta'); note.append(link('Saiba como funciona', '#/como-funciona-progresso')); content.append(note);
-  } else {
-    if (course.cover) {
-      const cover = el('img'); cover.src = course.cover; cover.alt = ''; cover.className = 'course-overview-cover'; content.append(cover);
-    }
-    const firstLesson = lessons(course)[0];
-    const watch = link('Assistir à primeira aula', `#/curso/${course.id}/aula/${firstLesson.id}`);
-    watch.className = 'button primary';
-    content.append(el('h2', 'Comece por uma aula'), el('p', 'Selecione uma aula na lista. Você pode assistir em qualquer ordem.'), watch);
   }
   function renderModules() {
     sidebar.replaceChildren(el('h2', 'Aulas do curso'));
@@ -201,7 +201,10 @@ function courseView(course, lesson) {
       sidebar.append(list);
     });
   }
-  renderModules(); layout.append(content, sidebar); main.append(layout);
+  renderModules();
+  if (lesson) layout.append(content, sidebar);
+  else { layout.classList.add('course-overview-layout'); layout.append(sidebar); }
+  main.append(layout);
 }
 const admin = createAdminView({
   main, heading, announce, render,
