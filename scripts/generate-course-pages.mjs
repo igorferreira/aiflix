@@ -13,7 +13,7 @@ export function renderCoursePage(course) {
   const description = preparing
     ? `${course.title}: curso em preparação. Vídeos ainda não disponíveis. Aprendizagem gratuita em inteligência artificial no IAFLIX.`
     : course.description.replace(/\s+/g, ' ').trim().slice(0, 240);
-  const image = `https://iaflix.vercel.app/assets/images/social/course-${course.id}-v2.jpg`;
+  const image = `https://iaflix.vercel.app/assets/images/social/course-${course.id}-v3.jpg`;
   const lessonCount = course.modules.reduce((total, module) => total + module.lessons.length, 0);
   return `<!doctype html>
 <html lang="pt-BR">
@@ -55,7 +55,7 @@ export function renderCoursePage(course) {
   </header>
   <main id="content" tabindex="-1">
     <h1>${escapeHtml(course.title)}</h1>
-    <img class="cover" src="/assets/images/course-${course.id}.png" width="1200" height="630" alt="${escapeHtml(`Capa do curso ${course.title}`)}">
+    <img class="cover" src="/${escapeHtml(course.cover || `assets/images/course-${course.id}.png`)}" width="1200" height="630" alt="${escapeHtml(`Capa do curso ${course.title}`)}">
     <p>${escapeHtml(course.description)}</p>
     <p class="notice">${preparing ? 'Vídeos em preparação. Este curso ainda não possui aulas disponíveis.' : `${lessonCount} ${lessonCount === 1 ? 'aula disponível' : 'aulas disponíveis'} · Acesso gratuito, sem matrícula.`}</p>
     <div class="actions">

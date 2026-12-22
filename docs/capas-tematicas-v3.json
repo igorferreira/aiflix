@@ -1,0 +1,90 @@
+[
+  {
+    "courseId": "introducao-ia",
+    "sourceFile": "exec-3bb3f845-7a55-4d84-85e1-186b6ada4aaf.png",
+    "cover": "assets/images/course-introducao-ia-v3.png",
+    "coverSha256": "54d7d737fc81449afe0cc511b71e1f99d0ace4b9a2934c5b4db34d278b59b860",
+    "social": "assets/images/social/course-introducao-ia-v3.jpg",
+    "socialSha256": "e41eccc875272ceacb8ced25f4e5927875de181f743ca5ff9837e6f75b7ef42a"
+  },
+  {
+    "courseId": "regressao-linear",
+    "sourceFile": "exec-f71786bf-2463-4791-9e44-65203c593fb0.png",
+    "cover": "assets/images/course-regressao-linear-v3.png",
+    "coverSha256": "002a874b53a200d7585c641cb0ba212db1444048561a31a39e169de0365a3800",
+    "social": "assets/images/social/course-regressao-linear-v3.jpg",
+    "socialSha256": "428823f2a8d6b1196c538c373f81b158ead76ad153b1a3c320a51859f7fab2ad"
+  },
+  {
+    "courseId": "arvore-decisao",
+    "sourceFile": "exec-f6da3cef-acca-4caf-81f9-ba05111f07a9.png",
+    "cover": "assets/images/course-arvore-decisao-v3.png",
+    "coverSha256": "2836633484707da9a94b615940bffe0b653354b175b816873deabe9ec8f0eb73",
+    "social": "assets/images/social/course-arvore-decisao-v3.jpg",
+    "socialSha256": "b295fe27e7dc23b44345c8af0cc9124ef072eaf41b5d364bf57e3f6e0f64a9c5"
+  },
+  {
+    "courseId": "harness",
+    "sourceFile": "exec-03db67ab-091e-40f9-9187-d2597930e254.png",
+    "cover": "assets/images/course-harness-v3.png",
+    "coverSha256": "c6b44d235a0763123369ea93b627d9575ec064262436569da8d158f6f4fa36df",
+    "social": "assets/images/social/course-harness-v3.jpg",
+    "socialSha256": "ecace23886cf2596226fa7fda6fb91f5596df1f127171c9e169d4323a53cb108"
+  },
+  {
+    "courseId": "gerencia-contexto",
+    "sourceFile": "exec-51d6b600-03bc-48f3-bfae-0a1cead44492.png",
+    "cover": "assets/images/course-gerencia-contexto-v3.png",
+    "coverSha256": "86f486457abaa92a7c92a444351235b000b8093ce299d3e86fa2d56094d94216",
+    "social": "assets/images/social/course-gerencia-contexto-v3.jpg",
+    "socialSha256": "093b0a6fa8955aa572e07777006eb952602c8849b141de6bbfe9d87125656396"
+  },
+  {
+    "courseId": "memoria-ia",
+    "sourceFile": "exec-6f8e60ee-6d15-402b-92ce-98f54eb30c36.png",
+    "cover": "assets/images/course-memoria-ia-v3.png",
+    "coverSha256": "403852d53c52daabf9f179afe9172329ba8d662469a321d3e3ffe5199c6c6a91",
+    "social": "assets/images/social/course-memoria-ia-v3.jpg",
+    "socialSha256": "6e0438c822c8bbc5bd6a710279d206be9830e05f7f54abd9de187ea919ce8a1b"
+  },
+  {
+    "courseId": "agentes-ia",
+    "sourceFile": "exec-e4bd58be-efa8-4bd6-99a7-86840ba740af.png",
+    "cover": "assets/images/course-agentes-ia-v3.png",
+    "coverSha256": "fa5d84aaad905bc43fd53a7172a165e01d055ca054a9e6c7131535b4e2355e64",
+    "social": "assets/images/social/course-agentes-ia-v3.jpg",
+    "socialSha256": "9aeed3976fb307342a7c28f9f757d816641224d67b39bf01d7b518665c3771a3"
+  },
+  {
+    "courseId": "langchain",
+    "sourceFile": "exec-03c1b185-1ff8-4e18-8c6b-f9695734d25f.png",
+    "cover": "assets/images/course-langchain-v3.png",
+    "coverSha256": "d437b0d3fdd3bf710e454d733915f3f63eb174ee45606b37c50e88a4729d9a55",
+    "social": "assets/images/social/course-langchain-v3.jpg",
+    "socialSha256": "2e0d2486c179a4a9270678ab75c8b32542cd8706a8c8d066ec322f6e79473e75"
+  },
+  {
+    "courseId": "langgraph",
+    "sourceFile": "exec-c0c63a65-e1ab-4fb2-8321-adf263283c7d.png",
+    "cover": "assets/images/course-langgraph-v3.png",
+    "coverSha256": "34c7ca98747856999652b89bae489bab81f7bb6cb636228213a4f17ac11e6e72",
+    "social": "assets/images/social/course-langgraph-v3.jpg",
+    "socialSha256": "229749b578b7bf2c2274ccb356b039cd816d658eb710628c6cd87260d5b8b570"
+  },
+  {
+    "courseId": "langsmith",
+    "sourceFile": "exec-d1675b85-4830-4a22-a6c9-0c1f97b46132.png",
+    "cover": "assets/images/course-langsmith-v3.png",
+    "coverSha256": "0677443b29ec61fe0e7b13f2534fc4eed21381248e2b181f0fd9b71a4c9f06fe",
+    "social": "assets/images/social/course-langsmith-v3.jpg",
+    "socialSha256": "abc1824ae53fc87306dd426f6903f3933c50641a531fe39598df0d638db9e4e9"
+  },
+  {
+    "courseId": "forward-deployed-engineer",
+    "sourceFile": "exec-e66f4198-b767-4c12-8189-1f560af651fb.png",
+    "cover": "assets/images/course-forward-deployed-engineer-v3.png",
+    "coverSha256": "e2388f3e5e977c3ee49b919e7b75041b27cd067f2f59c23e45f01c6e7ee250fb",
+    "social": "assets/images/social/course-forward-deployed-engineer-v3.jpg",
+    "socialSha256": "b641ba14a7045df403909ca698f2d06cace0bce6f7e56aa446d928706878383a"
+  }
+]

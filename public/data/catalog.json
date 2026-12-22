@@ -32,7 +32,7 @@
           ]
         }
       ],
-      "cover": "assets/images/course-introducao-ia.png"
+      "cover": "assets/images/course-introducao-ia-v3.png"
     },
     {
       "id": "regressao-linear",
@@ -65,7 +65,7 @@
           ]
         }
       ],
-      "cover": "assets/images/course-regressao-linear.png"
+      "cover": "assets/images/course-regressao-linear-v3.png"
     },
     {
       "id": "arvore-decisao",
@@ -98,7 +98,7 @@
           ]
         }
       ],
-      "cover": "assets/images/course-arvore-decisao.png"
+      "cover": "assets/images/course-arvore-decisao-v3.png"
     },
     {
       "id": "harness",
@@ -320,7 +320,7 @@
           ]
         }
       ],
-      "cover": "assets/images/course-harness.png"
+      "cover": "assets/images/course-harness-v3.png"
     },
     {
       "id": "gerencia-contexto",
@@ -538,7 +538,7 @@
           ]
         }
       ],
-      "cover": "assets/images/course-gerencia-contexto.png"
+      "cover": "assets/images/course-gerencia-contexto-v3.png"
     },
     {
       "id": "memoria-ia",
@@ -756,7 +756,7 @@
           ]
         }
       ],
-      "cover": "assets/images/course-memoria-ia.png"
+      "cover": "assets/images/course-memoria-ia-v3.png"
     },
     {
       "id": "agentes-ia",
@@ -974,7 +974,7 @@
           ]
         }
       ],
-      "cover": "assets/images/course-agentes-ia.png"
+      "cover": "assets/images/course-agentes-ia-v3.png"
     },
     {
       "id": "langchain",
@@ -1035,7 +1035,7 @@
           ]
         }
       ],
-      "cover": "assets/images/course-langchain.png"
+      "cover": "assets/images/course-langchain-v3.png"
     },
     {
       "id": "langgraph",
@@ -1111,7 +1111,7 @@
           ]
         }
       ],
-      "cover": "assets/images/course-langgraph.png"
+      "cover": "assets/images/course-langgraph-v3.png"
     },
     {
       "id": "langsmith",
@@ -1191,7 +1191,7 @@
           ]
         }
       ],
-      "cover": "assets/images/course-langsmith.png"
+      "cover": "assets/images/course-langsmith-v3.png"
     },
     {
       "id": "forward-deployed-engineer",
@@ -1407,7 +1407,7 @@
           ]
         }
       ],
-      "cover": "assets/images/course-forward-deployed-engineer.png"
+      "cover": "assets/images/course-forward-deployed-engineer-v3.png"
     }
   ],
   "tracks": [
