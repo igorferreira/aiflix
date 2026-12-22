@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-22",
+  "codeCommit": "a7e3889ec2eeee3c92a4ff704d8d80dce2211d6b",
+  "deploymentId": "dpl_dDWPbWkKDktxTNpeARVdyyefuh49",
+  "state": "READY",
+  "alias": "https://iaflix.vercel.app",
+  "desktop": {
+    "url": "https://iaflix.vercel.app/?versao=a7e3889",
+    "status": 200,
+    "courses": 11,
+    "lessons": 82,
+    "columns": "310.5px 310.5px 310.5px 310.5px",
+    "overflow": false,
+    "images": true,
+    "cards": 11,
+    "fde": "forward-deployed-engineer"
+  },
+  "mobile": {
+    "width": 375,
+    "overflow": false,
+    "columns": "337.5px",
+    "cards": 11,
+    "images": true,
+    "landingStatus": 200,
+    "landingOpensCourse": true,
+    "socialImageStatus": 200,
+    "socialBytes": 71083
+  },
+  "playback": {
+    "lesson": "fde-aula-01",
+    "video": "g0xspPbCUDw",
+    "elapsed": "0:31",
+    "pauseControlObserved": true
+  },
+  "progress": {
+    "profile": "incognito",
+    "markReload": true,
+    "unmarkReload": true
+  },
+  "limit": "Reprodução em produção conferida na primeira aula; as 16 foram reproduzidas localmente."
+}

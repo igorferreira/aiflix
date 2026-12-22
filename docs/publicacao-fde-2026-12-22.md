@@ -41,4 +41,22 @@ Não houve visualização integral das 9h33min46s: curadoria baseada em metadado
 
 ## Publicação
 
-Commit, push, implantação e verificação do alias em execução. O resultado remoto será acrescentado após conferir a URL pública.
+Código publicado: `a7e3889ec2eeee3c92a4ff704d8d80dce2211d6b`, enviado a `origin/main`.
+Implantação Vercel: `dpl_dDWPbWkKDktxTNpeARVdyyefuh49`, estado `READY`.
+Alias https://iaflix.vercel.app atualizado da implantação antiga para esta versão.
+
+Conferência pública em perfil anônimo:
+
+- Catálogo HTTP 200: 11 cursos e 82 aulas; FDE no final de IA para Devs.
+- Home com 11 capas carregadas: quatro colunas em 1440 px e uma em 375 px, sem overflow horizontal.
+- Página https://iaflix.vercel.app/cursos/forward-deployed-engineer/ e JPEG social HTTP 200; imagem social com 71083 bytes.
+- Primeira aula FDE reproduzida até 0:31, com controle de pausa; iframe e link apontam ao vídeo `g0xspPbCUDw`.
+- Marcar e desmarcar a primeira aula persistiram após recargas reais da página; perfil de teste terminou sem aulas marcadas.
+- As 16 aulas foram reproduzidas localmente; em produção a repetição de playback foi limitada à primeira aula.
+- Os 59 vínculos de aula/vídeo do Git anterior e a ordem relativa dos cursos nas trilhas foram preservados.
+
+Evidência: `docs/evidencias/fde/producao.json`. O commit documental posterior registra esta implantação; não altera os arquivos servidos.
+
+## Arquivos alterados
+
+Catálogo em `public/data/catalog.json`; grade em `public/assets/js/app.js` e `public/styles.css`; fontes externas existentes em `public/assets/js/catalog.js` e `vercel.json`; capas em `public/assets/images/course-*` e `public/assets/images/social/course-*-v2.jpg`; páginas em `public/cursos/*/index.html`; geradores em `scripts/generate-thumbnails.py` e `scripts/generate-course-pages.mjs`; testes em `tests/frontend.test.mjs`, `tests/qa-browser.mjs`, `tests/course-sharing.test.mjs` e `tests/whatsapp-preview.test.mjs`; decisões e evidências em PRD, TASKS, Spec 001 e `docs/`.
