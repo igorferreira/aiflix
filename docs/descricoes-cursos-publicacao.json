@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-22",
+  "result": "PASS",
+  "url": "https://iaflix.vercel.app/",
+  "codeCommit": "a711e0a13865eb1a0d6a2f75edea0719dfd171b3",
+  "deployment": "dpl_EQYqx8LHzVNuFnb8jJ4uJUVzh25N",
+  "catalogMatchesLocal": true,
+  "verifiedDescriptionsAndMetadata": [
+    "introducao-ia",
+    "regressao-linear",
+    "arvore-decisao",
+    "harness",
+    "gerencia-contexto",
+    "memoria-ia",
+    "agentes-ia",
+    "langchain",
+    "langgraph",
+    "langsmith",
+    "forward-deployed-engineer"
+  ],
+  "unitTestsPassed": 35
+}

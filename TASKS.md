@@ -15,7 +15,7 @@ Status: `concluída` exige evidência; `em andamento` identifica execução real
 
 | ID | Pedido / tarefa | Status | Agente responsável / executor | Dependência e evidência |
 |---|---|---|---|---|
-| DESC-01 | Publicar as 11 descrições breves aprovadas; commit e push | em andamento | Codex / root (executor) | Textos fornecidos e aprovados na conversa; créditos das aulas preservados; descrições anteriores arquivadas em docs/descricoes-cursos-anteriores.json |
+| DESC-01 | Publicar as 11 descrições breves aprovadas; commit e push | concluída e publicada | Codex / root (executor) | a711e0a; 35 testes; catálogo e 11 páginas/metadados conferidos em produção; docs/descricoes-cursos-publicacao.json |
 | LAYOUT-04 | Corrigir layout dos cursos e espaçamento entre links em todas as páginas; publicar | concluída e publicada | Codex / root (executor) | 98f093d e 3eb9b6b; 35 testes, 241 checks; 11 cursos em 375/1440 px conferidos em produção; docs/layout-curso-v1.md |
 | CAPAS-03 | Publicar 11 artes temáticas diferentes nos cursos e compartilhamento, commit e push | concluída e publicada | Codex / root (executor) | 4c1d529; 35 testes; capas em 390/1440 px; 22 hashes públicos e 11 páginas conferidos; docs/capas-tematicas-v3-producao.json |
 | UX-FDE-PUB-01 | Publicar FDE, substituir carrosséis por grade vertical e criar todas as capas; commit e push | concluída e publicada | Codex / root (executor) | Autorização de 22/12/2026; ADR 0007; 35 testes e 227 checks; a7e3889; deploy READY e alias conferido; docs/publicacao-fde-2026-12-22.md |
