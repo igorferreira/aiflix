@@ -21,7 +21,10 @@ try {
   ok(await page.getByRole('link',{name:'Assistir agora',exact:true}).getAttribute('href')==='#/curso/alpha/aula/alpha-lesson',`CTA aponta primeira aula ${width}`);
   const art=await page.locator('.course-card .course-art').first().boundingBox();ok(Math.abs(art.width/art.height-16/9)<.03,`cartão16:9 ${width}`);
   await page.getByRole('link',{name:'Assistir agora',exact:true}).focus();ok(await page.evaluate(()=>document.activeElement.textContent==='Assistir agora'),`CTA foco ${width}`);
-  if(width===320){await page.getByRole('button',{name:'Próximo: Todos os cursos',exact:true}).click();ok(await page.getByRole('region',{name:'Cursos: Todos os cursos',exact:true}).evaluate(el=>el.scrollLeft>0),'carrossel avança sem overflow global');}
+  const grid = page.getByRole('region',{name:'Cursos: Todos os cursos',exact:true});
+  ok(await grid.evaluate(el=>el.scrollWidth<=el.clientWidth),'grade não exige rolagem lateral');
+  if(width===320){const cards=await grid.locator('.course-card').all();ok((await cards[1].boundingBox()).y>(await cards[0].boundingBox()).y,'cursos empilhados no celular');}
+  ok(await page.getByRole('button',{name:'Próximo: Todos os cursos',exact:true}).count()===0,'sem controle lateral obsoleto');
 
   await page.goto(`${base}/#/curso/alpha/aula/alpha-lesson`);await page.getByRole('button',{name:'Marcar como concluída',exact:true}).waitFor();
   ok(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth),`lesson overflow ${width}`);
@@ -56,7 +59,7 @@ try {
  const realCatalog=await (await realPage.request.get(`${base}/data/catalog.json`)).json();
  ok(await realPage.getByRole('region',{name:'Cursos: Todos os cursos',exact:true}).locator('.course-card').count()===realCatalog.courses.length,'home exibe todos os cursos do catálogo');
  const devCourses=realCatalog.tracks.find(track=>track.id==='devs').courseIds;
- for(const id of ['langchain','langgraph','langsmith']){
+ for(const id of ['langchain','langgraph','langsmith','forward-deployed-engineer']){
   const course=realCatalog.courses.find(course=>course.id===id);
   ok(devCourses.includes(id)&&course?.status!=='preparing'&&course?.modules.some(module=>module.lessons.length>0),`curso ${id} disponível na trilha IA para Devs`);
  }
@@ -68,7 +71,7 @@ try {
   for(const image of await images.all()){await image.scrollIntoViewIfNeeded();await realPage.waitForFunction(el=>el.complete&&el.naturalWidth>0,await image.elementHandle());const box=await image.boundingBox();ok(Math.abs(box.width/box.height-16/9)<.03,`capa real16:9 ${width}`)}
   await realPage.getByRole('link',{name:'Assistir agora',exact:true}).focus();await realPage.keyboard.press('Enter');await realPage.locator('iframe.player').waitFor();ok(realPage.url().endsWith('#/curso/introducao-ia/aula/introducao-ia-aula'),`CTA real abre aula ${width}`);
  }
- for(const id of ['langchain','langgraph','langsmith']){
+ for(const id of ['langchain','langgraph','langsmith','forward-deployed-engineer']){
   const course=realCatalog.courses.find(course=>course.id===id);
   await realPage.goto(base);
   const track=realPage.getByRole('region',{name:'Cursos: IA para Devs',exact:true});

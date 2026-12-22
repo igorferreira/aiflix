@@ -1,4 +1,4 @@
-import { validateCatalog, youtubeId, resolveRoute, lessonAuthor } from './catalog.js';
+import { validateCatalog, lessonVideo, resolveRoute, lessonAuthor } from './catalog.js';
 import { createProgress } from './progress.js';
 import { el, link, button } from './ui.js';
 import { createAdminView } from './admin.js';
@@ -43,20 +43,12 @@ function card(course, eager = false) {
   article.append(title, el('p', course.description), el('p', `${list.length} ${list.length === 1 ? 'aula' : 'aulas'} · ${duration(list.reduce((sum, lesson) => sum + lesson.durationSeconds, 0))}`, 'meta'), el('p', statsText(course), 'meta'));
   return article;
 }
-function group(title, description, courses, carousel = false, eager = false) {
+function group(title, description, courses, eager = false) {
   const section = el('section'); const header = el('div', undefined, 'section-head'); header.append(el('h2', title)); section.append(header);
   if (description) section.append(el('p', description));
   if (!courses.length) { section.append(el('p', 'Conteúdo em preparação.', 'empty')); return section; }
-  const list = el('div', undefined, carousel ? 'carousel' : 'course-grid');
-  if (carousel) {
-    list.tabIndex = 0; list.setAttribute('role', 'region'); list.setAttribute('aria-label', `Cursos: ${title}`);
-    const actions = el('div', undefined, 'actions');
-    for (const [label, direction] of [['Anterior', -1], ['Próximo', 1]]) {
-      const control = button(label, () => list.scrollBy({ left: direction * list.clientWidth * .8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }));
-      control.setAttribute('aria-label', `${label}: ${title}`); actions.append(control);
-    }
-    header.append(actions);
-  }
+  const list = el('div', undefined, 'course-grid');
+  list.setAttribute('role', 'region'); list.setAttribute('aria-label', `Cursos: ${title}`);
   courses.forEach(course => list.append(card(course, eager))); section.append(list); return section;
 }
 function home() {
@@ -80,7 +72,7 @@ function home() {
     } else visual.append(artwork(course));
     feature.append(copy, visual); main.append(feature);
   }
-  if (catalog.courses.length) main.append(group('Todos os cursos', 'Acesso direto, sem matrícula ou pré-requisitos.', catalog.courses, true, true));
+  if (catalog.courses.length) main.append(group('Todos os cursos', 'Acesso direto, sem matrícula ou pré-requisitos.', catalog.courses, true));
   if (catalog.creators?.length) {
     const section = el('section'); section.setAttribute('aria-labelledby', 'youtubers-title');
     const title = el('h2', 'YouTubers indicados'); title.id = 'youtubers-title';
@@ -99,7 +91,7 @@ function home() {
     for (const path of catalog.learnPaths) { const article = el('article', undefined, 'course-card'); const title = el('h3'); title.append(link(path.title, `#/caminho/${path.id}`)); article.append(title, el('p', path.description), el('p', `${path.courseIds.length} cursos · sequência recomendada`, 'meta')); section.append(article); }
     main.append(section);
   }
-  catalog.tracks.filter(track => track.courseIds.length).forEach(track => main.append(group(track.title, track.description, track.courseIds.map(id => catalog.courses.find(course => course.id === id)), true)));
+  catalog.tracks.filter(track => track.courseIds.length).forEach(track => main.append(group(track.title, track.description, track.courseIds.map(id => catalog.courses.find(course => course.id === id)))));
   const upcomingTracks = catalog.tracks.filter(track => !track.courseIds.length);
   if (upcomingTracks.length) {
     const upcoming = el('section');
@@ -152,8 +144,11 @@ function courseView(course, lesson) {
   const layout = el('div', undefined, 'course-layout'); const content = el('section'); const sidebar = el('aside'); sidebar.setAttribute('aria-label', 'Módulos e aulas');
   if (lesson) {
     const author = lessonAuthor(lesson, catalog);
-    content.append(el('h2', lesson.title), el('p', `${duration(lesson.durationSeconds)} · Reprodução pelo YouTube`, 'meta'));
-    const iframe = el('iframe'); iframe.className = 'player'; iframe.src = `https://www.youtube.com/embed/${youtubeId(lesson.youtubeUrl)}`; iframe.title = `Aula: ${lesson.title}`; iframe.allow = 'accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen'; iframe.allowFullscreen = true; iframe.referrerPolicy = 'strict-origin-when-cross-origin'; content.append(iframe);
+    const video = lessonVideo(lesson);
+    content.append(el('h2', lesson.title), el('p', `${duration(lesson.durationSeconds)} · ${video.embed ? `Reprodução pelo ${video.provider}` : `Vídeo externo · ${video.provider}`}`, 'meta'));
+    if (video.embed) {
+      const iframe = el('iframe'); iframe.className = 'player'; iframe.src = video.embed; iframe.title = `Aula: ${lesson.title}`; iframe.allow = 'accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen'; iframe.allowFullscreen = true; iframe.referrerPolicy = 'strict-origin-when-cross-origin'; content.append(iframe);
+    }
     const videoFooter = el('div', undefined, 'video-footer-attribution');
     const authorLine = el('p', 'Canal: ', 'video-author-line');
     authorLine.append(el('strong', author.name));
@@ -164,7 +159,7 @@ function courseView(course, lesson) {
       channelLink.className = 'channel-link';
       authorLine.append(channelLink);
     }
-    const external = link('Abrir no YouTube (nova aba)', `https://www.youtube.com/watch?v=${youtubeId(lesson.youtubeUrl)}`);
+    const external = link(`Abrir no ${video.provider} (nova aba)`, video.url);
     external.target = '_blank';
     external.rel = 'noopener noreferrer';
     external.className = 'video-external-link';

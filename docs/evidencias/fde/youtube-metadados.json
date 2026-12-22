@@ -1,0 +1,1350 @@
+{
+  "checkedAt": "2026-12-22",
+  "source": "Páginas públicas watch do YouTube, perfil anônimo; resposta do player da página. Não comprova reprodução no IAFLIX.",
+  "videos": [
+    {
+      "id": "g0xspPbCUDw",
+      "title": "What is a Forward-Deployed Engineer? | FDEs Explained",
+      "author": "McKinsey & Company",
+      "authorUrl": "http://www.youtube.com/@McKinsey",
+      "durationSeconds": 1059,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "de",
+          "name": {
+            "simpleText": "Alemão (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ar",
+          "name": {
+            "simpleText": "Árabe (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "bn",
+          "name": {
+            "simpleText": "Bengali (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ko",
+          "name": {
+            "simpleText": "Coreano (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "es",
+          "name": {
+            "simpleText": "Espanhol (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "fr",
+          "name": {
+            "simpleText": "Francês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "iw",
+          "name": {
+            "simpleText": "Hebraico (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "hi",
+          "name": {
+            "simpleText": "Hindi (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "nl",
+          "name": {
+            "simpleText": "Holandês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "id",
+          "name": {
+            "simpleText": "Indonésio (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "en",
+          "name": {
+            "simpleText": "Inglês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "it",
+          "name": {
+            "simpleText": "Italiano (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ja",
+          "name": {
+            "simpleText": "Japonês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ml",
+          "name": {
+            "simpleText": "Malaiala (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "pa",
+          "name": {
+            "simpleText": "Panjabi (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "pl",
+          "name": {
+            "simpleText": "Polonês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "pt",
+          "name": {
+            "simpleText": "Português (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ru",
+          "name": {
+            "simpleText": "Russo (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ta",
+          "name": {
+            "simpleText": "Tâmil (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "te",
+          "name": {
+            "simpleText": "Télugo (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "uk",
+          "name": {
+            "simpleText": "Ucraniano (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [
+        {
+          "displayName": "Árabe",
+          "id": "ar.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Bengali",
+          "id": "bn.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Alemão (DE)",
+          "id": "de-DE.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Espanhol (US)",
+          "id": "es-US.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Francês (FR)",
+          "id": "fr-FR.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Hindi",
+          "id": "hi.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Indonésio",
+          "id": "id.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Italiano",
+          "id": "it.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Hebraico",
+          "id": "iw.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Japonês",
+          "id": "ja.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Coreano",
+          "id": "ko.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Malaiala",
+          "id": "ml.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Holandês (NL)",
+          "id": "nl-NL.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Panjabi",
+          "id": "pa.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Polonês",
+          "id": "pl.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Português (BR)",
+          "id": "pt-BR.10",
+          "audioIsDefault": true,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Russo",
+          "id": "ru.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Tâmil",
+          "id": "ta.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Télugo",
+          "id": "te.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Ucraniano",
+          "id": "uk.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Inglês (US) original",
+          "id": "en-US.4",
+          "audioIsDefault": false
+        }
+      ],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Inglês"
+    },
+    {
+      "id": "Kk3Vj0zP_OA",
+      "title": "A Day in the Life of a Forward Deployed Engineer",
+      "author": "Analytics Vidhya",
+      "authorUrl": "http://www.youtube.com/@Analyticsvidhya",
+      "durationSeconds": 414,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "de",
+          "name": {
+            "simpleText": "Alemão (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ar",
+          "name": {
+            "simpleText": "Árabe (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "bn",
+          "name": {
+            "simpleText": "Bengali (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ko",
+          "name": {
+            "simpleText": "Coreano (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "es",
+          "name": {
+            "simpleText": "Espanhol (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "fr",
+          "name": {
+            "simpleText": "Francês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "iw",
+          "name": {
+            "simpleText": "Hebraico (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "hi",
+          "name": {
+            "simpleText": "Hindi (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "nl",
+          "name": {
+            "simpleText": "Holandês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "id",
+          "name": {
+            "simpleText": "Indonésio (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "en",
+          "name": {
+            "simpleText": "Inglês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "it",
+          "name": {
+            "simpleText": "Italiano (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ja",
+          "name": {
+            "simpleText": "Japonês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ml",
+          "name": {
+            "simpleText": "Malaiala (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "pa",
+          "name": {
+            "simpleText": "Panjabi (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "pl",
+          "name": {
+            "simpleText": "Polonês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "pt",
+          "name": {
+            "simpleText": "Português (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ru",
+          "name": {
+            "simpleText": "Russo (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ta",
+          "name": {
+            "simpleText": "Tâmil (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "te",
+          "name": {
+            "simpleText": "Télugo (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "uk",
+          "name": {
+            "simpleText": "Ucraniano (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [
+        {
+          "displayName": "Árabe",
+          "id": "ar.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Bengali",
+          "id": "bn.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Alemão (DE)",
+          "id": "de-DE.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Espanhol (US)",
+          "id": "es-US.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Francês (FR)",
+          "id": "fr-FR.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Hindi",
+          "id": "hi.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Indonésio",
+          "id": "id.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Italiano",
+          "id": "it.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Hebraico",
+          "id": "iw.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Japonês",
+          "id": "ja.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Coreano",
+          "id": "ko.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Malaiala",
+          "id": "ml.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Holandês (NL)",
+          "id": "nl-NL.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Panjabi",
+          "id": "pa.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Polonês",
+          "id": "pl.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Português (BR)",
+          "id": "pt-BR.10",
+          "audioIsDefault": true,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Russo",
+          "id": "ru.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Tâmil",
+          "id": "ta.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Télugo",
+          "id": "te.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Ucraniano",
+          "id": "uk.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Inglês (US) original",
+          "id": "en-US.4",
+          "audioIsDefault": false
+        }
+      ],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Inglês"
+    },
+    {
+      "id": "4XVnu-bdvQw",
+      "title": "COMO FAZER ENTREVISTAS COM USUÁRIOS? DESIGN - BATE PAPO COM O DESIGNER ANDRÉ MARTINS - ENTREVISTA",
+      "author": "uidesign",
+      "authorUrl": "http://www.youtube.com/@UIDesign",
+      "durationSeconds": 2525,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "pt",
+          "name": {
+            "simpleText": "Português (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Português (variante não declarada nos metadados)"
+    },
+    {
+      "id": "maVrep-fpMg",
+      "title": "IA sem estratégia é só hype: como usar GenAI para gerar valor real em produtos e negócios - TDC 2026",
+      "author": "Mova Negócios",
+      "authorUrl": "http://www.youtube.com/@movainovacaoenegocios",
+      "durationSeconds": 2693,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "pt",
+          "name": {
+            "simpleText": "Português (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Português (variante não declarada nos metadados)"
+    },
+    {
+      "id": "j84wN0zS8PE",
+      "title": "N8N + IA: Estamos todos usando agentes de IA de forma errada - Agentes de IA versus Workflows com IA",
+      "author": "@odeusdaia",
+      "authorUrl": "http://www.youtube.com/@odeusdaia",
+      "durationSeconds": 945,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "pt",
+          "name": {
+            "simpleText": "Português (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Português (variante não declarada nos metadados)"
+    },
+    {
+      "id": "jDcdffDtVbU",
+      "title": "API-first: escreva sua API antes de iniciar o desenvolvimento",
+      "author": "Bernardo Lobato | bernas_dev",
+      "authorUrl": "http://www.youtube.com/@bernardo.lobato",
+      "durationSeconds": 1227,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "pt",
+          "name": {
+            "simpleText": "Português (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Português (variante não declarada nos metadados)"
+    },
+    {
+      "id": "XqG3RN6VzDw",
+      "title": "Aula Completaça de Agentes RAG com tudo o que você precisa",
+      "author": "Hashtag Programação",
+      "authorUrl": "http://www.youtube.com/@HashtagProgramacao",
+      "durationSeconds": 6992,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "en-US",
+          "name": {
+            "simpleText": "Inglês (Estados Unidos) (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "pt",
+          "name": {
+            "simpleText": "Português (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [
+        {
+          "displayName": "Português (BR) original",
+          "id": "pt-BR.4",
+          "audioIsDefault": true
+        }
+      ],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Português brasileiro"
+    },
+    {
+      "id": "Nfk99Fz8H9k",
+      "title": "Fully local tool calling with Ollama",
+      "author": "LangChain",
+      "authorUrl": "http://www.youtube.com/@LangChain",
+      "durationSeconds": 760,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "en",
+          "name": {
+            "simpleText": "Inglês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [
+        {
+          "displayName": "Alemão (DE)",
+          "id": "de-DE.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Espanhol (US)",
+          "id": "es-US.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Francês (FR)",
+          "id": "fr-FR.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Hindi",
+          "id": "hi.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Indonésio",
+          "id": "id.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Italiano",
+          "id": "it.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Malaiala",
+          "id": "ml.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Holandês (NL)",
+          "id": "nl-NL.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Polonês",
+          "id": "pl.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Português (BR)",
+          "id": "pt-BR.10",
+          "audioIsDefault": true,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Ucraniano",
+          "id": "uk.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Inglês (US) original",
+          "id": "en-US.4",
+          "audioIsDefault": false
+        }
+      ],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Inglês"
+    },
+    {
+      "id": "JnYtqSYODgY",
+      "title": "Masterclass Criar agentes de IA: segurança, governança e objetivos",
+      "author": "MATH",
+      "authorUrl": "http://www.youtube.com/@math-group",
+      "durationSeconds": 4232,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "pt",
+          "name": {
+            "simpleText": "Português (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Português (variante não declarada nos metadados)"
+    },
+    {
+      "id": "tdOeUVERukA",
+      "title": "Add a Human-in-the-Loop to Your LangChain Agent (Next.js + TypeScript Tutorial)",
+      "author": "LangChain",
+      "authorUrl": "http://www.youtube.com/@LangChain",
+      "durationSeconds": 450,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "en",
+          "name": {
+            "simpleText": "Inglês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [
+        {
+          "displayName": "Alemão (DE)",
+          "id": "de-DE.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Espanhol (US)",
+          "id": "es-US.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Francês (FR)",
+          "id": "fr-FR.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Hindi",
+          "id": "hi.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Indonésio",
+          "id": "id.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Italiano",
+          "id": "it.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Japonês",
+          "id": "ja.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Malaiala",
+          "id": "ml.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Holandês (NL)",
+          "id": "nl-NL.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Polonês",
+          "id": "pl.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Português (BR)",
+          "id": "pt-BR.10",
+          "audioIsDefault": true,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Ucraniano",
+          "id": "uk.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Inglês (US) original",
+          "id": "en-US.4",
+          "audioIsDefault": false
+        }
+      ],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Inglês"
+    },
+    {
+      "id": "uiza7wp1KrE",
+      "title": "AI Evaluations Clearly Explained in 50 Minutes (Real Example) | Hamel Husain",
+      "author": "Peter Yang",
+      "authorUrl": "http://www.youtube.com/@PeterYangYT",
+      "durationSeconds": 3150,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "en",
+          "name": {
+            "simpleText": "Inglês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [
+        {
+          "displayName": "Árabe",
+          "id": "ar.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Bengali",
+          "id": "bn.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Alemão (DE)",
+          "id": "de-DE.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Espanhol (US)",
+          "id": "es-US.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Francês (FR)",
+          "id": "fr-FR.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Hindi",
+          "id": "hi.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Indonésio",
+          "id": "id.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Italiano",
+          "id": "it.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Hebraico",
+          "id": "iw.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Japonês",
+          "id": "ja.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Coreano",
+          "id": "ko.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Malaiala",
+          "id": "ml.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Holandês (NL)",
+          "id": "nl-NL.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Panjabi",
+          "id": "pa.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Polonês",
+          "id": "pl.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Português (BR)",
+          "id": "pt-BR.10",
+          "audioIsDefault": true,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Russo",
+          "id": "ru.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Tâmil",
+          "id": "ta.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Télugo",
+          "id": "te.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Ucraniano",
+          "id": "uk.10",
+          "audioIsDefault": false,
+          "isAutoDubbed": true
+        },
+        {
+          "displayName": "Inglês (US) original",
+          "id": "en-US.4",
+          "audioIsDefault": false
+        }
+      ],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Inglês"
+    },
+    {
+      "id": "rb7i8M8H3IY",
+      "title": "Agent Observability Deep Dive Demo | Grafana Cloud",
+      "author": "Grafana",
+      "authorUrl": "http://www.youtube.com/@Grafana",
+      "durationSeconds": 567,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "de-DE",
+          "name": {
+            "simpleText": "Alemão (Alemanha) (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ar",
+          "name": {
+            "simpleText": "Árabe (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "bn",
+          "name": {
+            "simpleText": "Bengali (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ko",
+          "name": {
+            "simpleText": "Coreano (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "es-US",
+          "name": {
+            "simpleText": "Espanhol (Estados Unidos) (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "fr-FR",
+          "name": {
+            "simpleText": "Francês (França) (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "iw",
+          "name": {
+            "simpleText": "Hebraico (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "hi",
+          "name": {
+            "simpleText": "Hindi (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "nl-NL",
+          "name": {
+            "simpleText": "Holandês (Países Baixos) (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "id",
+          "name": {
+            "simpleText": "Indonésio (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "en",
+          "name": {
+            "simpleText": "Inglês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "it",
+          "name": {
+            "simpleText": "Italiano (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ja",
+          "name": {
+            "simpleText": "Japonês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ml",
+          "name": {
+            "simpleText": "Malaiala (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "pa",
+          "name": {
+            "simpleText": "Panjabi (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "pl",
+          "name": {
+            "simpleText": "Polonês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "pt-BR",
+          "name": {
+            "simpleText": "Português (Brasil) (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "ru",
+          "name": {
+            "simpleText": "Russo (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "te",
+          "name": {
+            "simpleText": "Télugo (gerada automaticamente)"
+          },
+          "kind": "asr"
+        },
+        {
+          "languageCode": "uk",
+          "name": {
+            "simpleText": "Ucraniano (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [
+        {
+          "displayName": "Inglês (US) original",
+          "id": "en-US.4",
+          "audioIsDefault": true
+        }
+      ],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Inglês"
+    },
+    {
+      "id": "ZpSLWDIoyp4",
+      "title": "COMO FAZER DEPLOY DO JEITO CERTO | CI/CD | RACOELHO",
+      "author": "Rafael Coelho",
+      "authorUrl": "http://www.youtube.com/@racoelhoo",
+      "durationSeconds": 611,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "pt",
+          "name": {
+            "simpleText": "Português (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Português (variante não declarada nos metadados)"
+    },
+    {
+      "id": "lrFAeuukbwc",
+      "title": "FIAP Meetup #103 - Gerenciamento de Mudanças para projetos de adoção de IA",
+      "author": "FIAP",
+      "authorUrl": "http://www.youtube.com/@FiapBrasil",
+      "durationSeconds": 6133,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "pt",
+          "name": {
+            "simpleText": "Português (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Português (variante não declarada nos metadados)"
+    },
+    {
+      "id": "CGIdtLWA8GA",
+      "title": "How to demo your software work",
+      "author": "Software Journal",
+      "authorUrl": "http://www.youtube.com/@SoftwareJournal",
+      "durationSeconds": 263,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "en",
+          "name": {
+            "simpleText": "Inglês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Inglês"
+    },
+    {
+      "id": "cBD7_R-Cizg",
+      "title": "Colin Jarvis | Head of Forward Deployed Engineering at OpenAI: Trust. Product. Impact.",
+      "author": "Altimeter Capital",
+      "authorUrl": "http://www.youtube.com/@AltimeterCapital",
+      "durationSeconds": 2405,
+      "private": false,
+      "unlisted": false,
+      "captions": [
+        {
+          "languageCode": "en",
+          "name": {
+            "simpleText": "Inglês (gerada automaticamente)"
+          },
+          "kind": "asr"
+        }
+      ],
+      "audio": [],
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true
+      },
+      "editorialLanguage": "Inglês"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+npm notice run build
+npm notice run node scripts/generate-course-pages.mjs
+11 páginas de curso geradas com metadados de compartilhamento.

@@ -114,3 +114,11 @@ Igor autorizou ativar PWA: instalação pelo navegador com identidade IAFLIX e a
 ## YouTubers indicados — 23/11/2026
 
 Igor solicitou seção de indicação de YouTubers e indicou https://www.youtube.com/@ronnaldhawk como canal que acompanha sobre IA. Mostrar indicação comunitária e acesso ao canal original na home, com dados editáveis no catálogo. Não alegar ranking de audiência nem parceria. Seleção de vídeos para cursos segue dependente de curadoria verificável; indicar um canal não publica aulas automaticamente.
+
+## Fontes externas de vídeo — v0.5
+
+Aulas podem usar YouTube, Vimeo público ou um post público do X. YouTube e Vimeo usam o player do provedor. O piloto do X abre a publicação original e pode ser usado como material complementar. O catálogo identifica a origem da aula e mantém o progresso local pelo ID existente. [ADR 0005](docs/adrs/0005-fontes-externas-de-video.md)
+
+## Catálogo vertical e curso FDE — v0.6 — 22/12/2026
+
+Igor autorizou explicitamente publicar todas as alterações desta entrega, incluindo o curso FDE, com commit e push. A home passa de carrosséis horizontais para grades responsivas com rolagem vertical, preservando agrupamentos e ordem dos cursos. Todas as 11 capas recebem identidade editorial consistente e versões para compartilhamento. O FDE entra como curso independente após LangSmith em IA para Devs: oito módulos, 16 vídeos individuais do YouTube, atividades propostas pelo IAFLIX e acesso sem pré-requisitos. Nenhuma implementação do copiloto é incluída. Essa autorização substitui a restrição de publicação do rascunho inicial.

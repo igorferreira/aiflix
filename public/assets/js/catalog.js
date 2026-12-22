@@ -13,6 +13,24 @@ export function youtubeId(value) {
   if (!id || !/^[A-Za-z0-9_-]{11}$/.test(id) || url.port) throw new Error('Vídeo YouTube inválido');
   return id;
 }
+export function lessonVideo(lesson) {
+  if (lesson.videoUrl === undefined) {
+    const id = youtubeId(lesson.youtubeUrl);
+    return { provider: 'YouTube', url: `https://www.youtube.com/watch?v=${id}`, embed: `https://www.youtube.com/embed/${id}` };
+  }
+  if (lesson.youtubeUrl !== undefined) throw new Error('Informe uma única fonte de vídeo');
+  const url = httpsUrl(lesson.videoUrl);
+  if (!url.port && url.hostname === 'x.com') {
+    const post = /^\/[A-Za-z0-9_]+\/status\/[0-9]+(?=\/|$)/.exec(url.pathname);
+    if (post && [post[0], `${post[0]}/video/1`].includes(url.pathname)) {
+      return { provider: 'X', url: `https://x.com${post[0]}` };
+    }
+  }
+  if (!url.port && ['vimeo.com', 'www.vimeo.com'].includes(url.hostname) && /^\/[0-9]+$/.test(url.pathname)) {
+    return { provider: 'Vimeo', url: `https://vimeo.com${url.pathname}`, embed: `https://player.vimeo.com/video${url.pathname}` };
+  }
+  throw new Error('Fonte de vídeo inválida');
+}
 export function validateCatalog(value) {
   const fail = (path, message) => { throw new Error(`${path}: ${message}`); };
   function object(item, path, required, optional = []) {
@@ -56,19 +74,21 @@ export function validateCatalog(value) {
     course.modules.forEach((module, j) => {
       const mp = `${p}.modules[${j}]`; object(module, mp, ['id', 'title', 'lessons']); identity(module, mp, 'module'); array(module.lessons, `${mp}.lessons`, true);
       module.lessons.forEach((lesson, k) => {
-        const lp = `${mp}.lessons[${k}]`; object(lesson, lp, ['id', 'title', 'description', 'durationSeconds', 'youtubeUrl', 'materials'], ['author', 'authorUrl', 'creatorId']); identity(lesson, lp, 'lesson'); text(lesson.description, `${lp}.description`, 4000, true);
+        const lp = `${mp}.lessons[${k}]`; object(lesson, lp, ['id', 'title', 'description', 'durationSeconds', 'materials'], ['youtubeUrl', 'videoUrl', 'author', 'authorUrl', 'creatorId']); identity(lesson, lp, 'lesson'); text(lesson.description, `${lp}.description`, 4000, true);
         if (lesson.author !== undefined) text(lesson.author, `${lp}.author`, 160);
         if (lesson.authorUrl !== undefined) {
           try {
             const u = httpsUrl(lesson.authorUrl);
-            if (!['youtube.com', 'www.youtube.com'].includes(u.hostname) || u.port || u.search || u.hash || !/^\/@[A-Za-z0-9._-]+$/.test(u.pathname)) throw new Error();
-          } catch { fail(`${lp}.authorUrl`, 'canal YouTube inválido'); }
+            const youtubeChannel = ['youtube.com', 'www.youtube.com'].includes(u.hostname) && /^\/@[A-Za-z0-9._-]+$/.test(u.pathname);
+            const externalProfile = lesson.videoUrl !== undefined && ['x.com', 'vimeo.com', 'www.vimeo.com'].includes(u.hostname) && /^\/[A-Za-z0-9_-]+$/.test(u.pathname);
+            if (u.port || u.search || u.hash || !(youtubeChannel || externalProfile)) throw new Error();
+          } catch { fail(`${lp}.authorUrl`, 'perfil de autoria inválido'); }
         }
         if (lesson.creatorId !== undefined) {
           if (!isId(lesson.creatorId)) fail(`${lp}.creatorId`, 'ID de criador inválido');
         }
         if (!Number.isSafeInteger(lesson.durationSeconds) || lesson.durationSeconds <= 0) fail(`${lp}.durationSeconds`, 'duração inválida');
-        try { youtubeId(lesson.youtubeUrl); } catch { fail(`${lp}.youtubeUrl`, 'URL YouTube inválida'); }
+        try { lessonVideo(lesson); } catch (error) { fail(`${lp}.${Object.hasOwn(lesson, 'videoUrl') ? 'videoUrl' : 'youtubeUrl'}`, error.message); }
         array(lesson.materials, `${lp}.materials`);
         lesson.materials.forEach((material, n) => {
           const mat = `${lp}.materials[${n}]`; object(material, mat, ['title', 'url']); text(material.title, `${mat}.title`, 160);

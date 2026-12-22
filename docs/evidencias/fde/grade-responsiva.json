@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-22",
+  "source": "T3 preview local IAFLIX",
+  "checks": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "cards": 11,
+      "display": "grid",
+      "columns": "284px",
+      "gridOverflow": false,
+      "images": [
+        {
+          "src": "assets/images/course-introducao-ia.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-regressao-linear.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-arvore-decisao.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-harness.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-gerencia-contexto.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-memoria-ia.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-agentes-ia.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-langchain.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-langgraph.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-langsmith.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-forward-deployed-engineer.png",
+          "ok": true
+        }
+      ],
+      "obsoleteControls": 0,
+      "rows": [
+        1030,
+        1455,
+        1855,
+        2254,
+        2654,
+        3054,
+        3454,
+        3854,
+        4253,
+        4653,
+        5053
+      ]
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "cards": 11,
+      "display": "grid",
+      "columns": "336.602px 336.602px",
+      "gridOverflow": false,
+      "images": [
+        {
+          "src": "assets/images/course-introducao-ia.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-regressao-linear.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-arvore-decisao.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-harness.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-gerencia-contexto.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-memoria-ia.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-agentes-ia.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-langchain.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-langgraph.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-langsmith.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-forward-deployed-engineer.png",
+          "ok": true
+        }
+      ],
+      "obsoleteControls": 0,
+      "rows": [
+        724,
+        724,
+        1153,
+        1153,
+        1582,
+        1582,
+        2012,
+        2012,
+        2441,
+        2441,
+        2871
+      ]
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "cards": 11,
+      "display": "grid",
+      "columns": "310.5px 310.5px 310.5px 310.5px",
+      "gridOverflow": false,
+      "images": [
+        {
+          "src": "assets/images/course-introducao-ia.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-regressao-linear.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-arvore-decisao.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-harness.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-gerencia-contexto.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-memoria-ia.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-agentes-ia.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-langchain.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-langgraph.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-langsmith.png",
+          "ok": true
+        },
+        {
+          "src": "assets/images/course-forward-deployed-engineer.png",
+          "ok": true
+        }
+      ],
+      "obsoleteControls": 0,
+      "rows": [
+        797,
+        797,
+        797,
+        797,
+        1237,
+        1237,
+        1237,
+        1237,
+        1651,
+        1651,
+        1651
+      ]
+    }
+  ]
+}

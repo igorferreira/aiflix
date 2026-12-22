@@ -1,0 +1,140 @@
+[
+  {
+    "lesson": 1,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-b1-f34e81] [cursor=pointer] [box=345,182,56,56]",
+      "                              - generic [ref=t3-27d37700-b1-f34e91] [box=61,307,1,1]: Tempo decorrido 3 seconds",
+      "                              - generic [ref=t3-27d37700-b1-f34e93] [box=110,307,1,1]: Duração 17 minutes, 40 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 2,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-b8-f36e87] [cursor=pointer] [box=345,182,56,56]",
+      "                            - generic [ref=t3-27d37700-b8-f36e97] [box=61,307,1,1]: Tempo decorrido 3 seconds",
+      "                            - generic [ref=t3-27d37700-b8-f36e99] [box=102,307,1,1]: Duração 6 minutes, 55 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 3,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-bf-f38e86] [cursor=pointer] [box=345,182,56,56]",
+      "                            - generic [ref=t3-27d37700-bf-f38e96] [box=61,307,1,1]: Tempo decorrido 3 seconds",
+      "                            - generic [ref=t3-27d37700-bf-f38e98] [box=110,307,1,1]: Duração 42 minutes, 5 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 4,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-bm-f40e86] [cursor=pointer] [box=345,182,56,56]",
+      "                            - generic [ref=t3-27d37700-bm-f40e96] [box=61,307,1,1]: Tempo decorrido 4 seconds",
+      "                            - generic [ref=t3-27d37700-bm-f40e98] [box=110,307,1,1]: Duração 44 minutes, 53 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 5,
+    "evidence": ["                      - button \"Pausar vídeo\" [ref=t3-27d37700-d3-f62e86] [cursor=pointer] [box=345,182,56,56]","                              - generic [ref=t3-27d37700-d3-f62e96] [box=61,307,1,1]: Tempo decorrido 3 seconds","                              - generic [ref=t3-27d37700-d3-f62e98] [box=110,307,1,1]: Duração 15 minutes, 45 seconds"]
+  },
+  {
+    "lesson": 6,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-8t-f11e86] [cursor=pointer] [box=345,182,56,56]",
+      "                              - generic [ref=t3-27d37700-8t-f11e96] [box=61,307,1,1]: Tempo decorrido 3 seconds",
+      "                              - generic [ref=t3-27d37700-8t-f11e98] [box=110,307,1,1]: Duração 20 minutes, 28 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 7,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-90-f13e86] [cursor=pointer] [box=345,182,56,56]",
+      "                              - generic [ref=t3-27d37700-90-f13e96] [box=61,307,1,1]: Tempo decorrido 3 seconds",
+      "                              - generic [ref=t3-27d37700-90-f13e98] [box=121,307,1,1]: Duração 1 hour, 56 minutes, 32 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 8,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-97-f15e81] [cursor=pointer] [box=345,182,56,56]",
+      "                              - generic [ref=t3-27d37700-97-f15e91] [box=61,307,1,1]: Tempo decorrido 3 seconds",
+      "                              - generic [ref=t3-27d37700-97-f15e93] [box=110,307,1,1]: Duração 12 minutes, 40 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 9,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-bt-f42e86] [cursor=pointer] [box=345,182,56,56]",
+      "                            - generic [ref=t3-27d37700-bt-f42e96] [box=61,307,1,1]: Tempo decorrido 3 seconds",
+      "                            - generic [ref=t3-27d37700-bt-f42e98] [box=121,307,1,1]: Duração 1 hour, 10 minutes, 32 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 10,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-9l-f19e81] [cursor=pointer] [box=345,182,56,56]",
+      "                              - generic [ref=t3-27d37700-9l-f19e91] [box=61,307,1,1]: Tempo decorrido 3 seconds",
+      "                              - generic [ref=t3-27d37700-9l-f19e93] [box=102,307,1,1]: Duração 7 minutes, 31 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 11,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-9s-f21e81] [cursor=pointer] [box=345,182,56,56]",
+      "                              - generic [ref=t3-27d37700-9s-f21e91] [box=61,307,1,1]: Tempo decorrido 3 seconds",
+      "                              - generic [ref=t3-27d37700-9s-f21e93] [box=110,307,1,1]: Duração 52 minutes, 30 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 12,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-c0-f44e81] [cursor=pointer] [box=345,182,56,56]",
+      "                              - generic [ref=t3-27d37700-c0-f44e91] [box=61,307,1,1]: Tempo decorrido 4 seconds",
+      "                              - generic [ref=t3-27d37700-c0-f44e93] [box=102,307,1,1]: Duração 9 minutes, 28 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 13,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-a6-f25e86] [cursor=pointer] [box=345,182,56,56]",
+      "                            - generic [ref=t3-27d37700-a6-f25e96] [box=61,307,1,1]: Tempo decorrido 3 seconds",
+      "                            - generic [ref=t3-27d37700-a6-f25e98] [box=110,307,1,1]: Duração 10 minutes, 11 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 14,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-c7-f46e80] [cursor=pointer] [box=345,182,56,56]",
+      "                            - generic [ref=t3-27d37700-c7-f46e90] [box=61,307,1,1]: Tempo decorrido 4 seconds",
+      "                            - generic [ref=t3-27d37700-c7-f46e92] [box=121,307,1,1]: Duração 1 hour, 42 minutes, 14 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 15,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-ak-f29e80] [cursor=pointer] [box=345,182,56,56]",
+      "                              - generic [ref=t3-27d37700-ak-f29e90] [box=61,307,1,1]: Tempo decorrido 3 seconds",
+      "                              - generic [ref=t3-27d37700-ak-f29e92] [box=102,307,1,1]: Duração 4 minutes, 23 seconds"
+    ],
+    "clicked": true
+  },
+  {
+    "lesson": 16,
+    "evidence": [
+      "                      - button \"Pausar vídeo\" [ref=t3-27d37700-au-f31e82] [cursor=pointer] [box=345,182,56,56]",
+      "                              - generic [ref=t3-27d37700-au-f31e92] [box=61,307,1,1]: Tempo decorrido 22 seconds",
+      "                              - generic [ref=t3-27d37700-au-f31e94] [box=110,307,1,1]: Duração 40 minutes, 5 seconds"
+    ]
+  }
+]

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { validateCatalog, youtubeId, resolveRoute, lessonAuthor } from '../public/assets/js/catalog.js';
+import { validateCatalog, youtubeId, lessonVideo, resolveRoute, lessonAuthor } from '../public/assets/js/catalog.js';
 import { createProgress } from '../public/assets/js/progress.js';
 const fixture = () => ({ schemaVersion: 2, courses: [{ id: 'test-course', title: 'Fixture de teste', description: '', modules: [{ id: 'test-module', title: 'Módulo de teste', lessons: [{ id: 'test-lesson', title: 'Aula fictícia isolada', description: '<img src=x onerror=alert(1)>', durationSeconds: 60, youtubeUrl: 'https://www.youtube.com/watch?v=abcdefghijk', materials: [] }] }] }], tracks: [], learnPaths: [{ id: 'test-path', title: 'Caminho', description: '', courseIds: ['test-course'] }] });
 test('catálogo preserva texto como dados, curso independente e referências em caminhos', () => {
@@ -129,7 +129,7 @@ test('catálogo publicado atende meta de >= 10 aulas por assunto em foco, sem v�
   for (const course of catalog.courses) {
     for (const mod of course.modules) {
       for (const lesson of mod.lessons) {
-        const vid = youtubeId(lesson.youtubeUrl);
+        const vid = lessonVideo(lesson).url;
         assert.equal(seenVideoIds.has(vid), false, `Vídeo duplicado no catálogo: ${vid} (${lesson.id})`);
         seenVideoIds.add(vid);
         assert.ok(lesson.author && lesson.author.trim().length > 0, `Aula sem author: ${lesson.id}`);
@@ -150,3 +150,22 @@ test('catálogo publicado atende meta de >= 10 aulas por assunto em foco, sem v�
 });
 
 
+
+test('fontes externas aceitam post do X e Vimeo público com destinos controlados', () => {
+  const catalog = fixture();
+  const lesson = catalog.courses[0].modules[0].lessons[0];
+  lesson.videoUrl = 'https://x.com/Example/status/123/video/1?s=19';
+  assert.throws(() => validateCatalog(catalog), /única fonte/);
+  delete lesson.youtubeUrl;
+  validateCatalog(catalog);
+  assert.deepEqual(lessonVideo(lesson), { provider: 'X', url: 'https://x.com/Example/status/123' });
+
+  lesson.videoUrl = 'https://vimeo.com/123';
+  validateCatalog(catalog);
+  assert.equal(lessonVideo(lesson).embed, 'https://player.vimeo.com/video/123');
+
+  for (const url of ['https://x.com.example.org/user/status/123', 'https://vimeo.com:444/123', 'https://x.com/user/status/123/other']) {
+    lesson.videoUrl = url;
+    assert.throws(() => validateCatalog(catalog), /videoUrl/);
+  }
+});

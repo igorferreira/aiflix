@@ -24,7 +24,7 @@ test('home e cursos entregam metadados no HTML e imagem social abaixo de 600 KB'
   for (const imageUrl of imageUrls) {
     const url = new URL(imageUrl);
     assert.equal(url.origin, 'https://iaflix.vercel.app');
-    assert.match(url.pathname, /^\/assets\/images\/social\/[a-z0-9-]+-v1\.jpg$/);
+    assert.match(url.pathname, /^\/assets\/images\/social\/[a-z0-9-]+-v[12]\.jpg$/);
     const image = await readFile(new URL('../public' + url.pathname, import.meta.url));
     assert.equal(image.subarray(0, 3).toString('hex'), 'ffd8ff');
     assert.ok(image.length < 600000, 'Imagem acima do limite do WhatsApp: ' + imageUrl);

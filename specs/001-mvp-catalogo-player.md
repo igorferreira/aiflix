@@ -189,3 +189,7 @@ A geração usa Node nativo, sem framework/dependência de produção nova; Verc
 ## Correção de marca — 15/11/2026
 
 Igor confirmou a marca pública **IAFLIX**. A grafia anterior em revisões históricas não define a identidade atual. Interface, logo, catálogo e compartilhamento usam IAFLIX; origem pública https://iaflix.vercel.app. Chave de progresso e cookie existentes continuam com prefixo legado por compatibilidade. Evidência e ajuste da primeira página: docs/ux-correcao-iaflix.md.
+
+## Revisão v3 — 22/12/2026
+
+Por decisão explícita do usuário, a grade responsiva vertical substitui o carrossel horizontal descrito nas seções anteriores. CA08 passa a exigir cartões acessíveis por teclado, quebra em linhas e ausência de rolagem horizontal no catálogo e nas trilhas em 320, 768 e 1440 px. Controles Anterior/Próximo de carrossel são removidos. Capas continuam opcionais no esquema para futuros cursos; todos os 11 cursos atuais recebem capas locais e sociais. FDE mantém acesso independente e progresso por IDs estáveis.

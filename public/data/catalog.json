@@ -133,6 +133,10 @@
               "youtubeUrl": "https://www.youtube.com/watch?v=fVdXQR4ctTo",
               "materials": [
                 {
+                  "title": "Estudo de caso sobre Gemini e Harness — publicação de @0xCodila no X",
+                  "url": "https://x.com/0xCodila/status/2127471483056255043"
+                },
+                {
                   "title": "Canal original — Ronnald Hawk | Engenharia de IA",
                   "url": "https://www.youtube.com/@ronnaldhawk"
                 }
@@ -975,7 +979,7 @@
     {
       "id": "langchain",
       "title": "LangChain",
-      "description": "Aprenda a combinar modelos e ferramentas e a construir agentes com LangChain v1. Curadoria IAFLIX com aulas em inglês.",
+      "description": "Aprenda a combinar modelos e ferramentas e a construir agentes com LangChain v1. Curadoria IAFLIX com aulas em inglês e português.",
       "modules": [
         {
           "id": "langchain-fundamentos",
@@ -990,6 +994,16 @@
               "materials": [],
               "author": "Siddhardhan",
               "authorUrl": "https://www.youtube.com/@Siddhardhan"
+            },
+            {
+              "id": "langchain-ferramentas-tool-calling",
+              "title": "LangChain Tutorial for Beginners: Tools and Tool Calling Explained",
+              "description": "Aula em inglês. Demonstra como transformar funções Python em ferramentas e acompanhar as chamadas feitas por um modelo.",
+              "durationSeconds": 3176,
+              "youtubeUrl": "https://www.youtube.com/watch?v=wj4OMv8K1_A",
+              "materials": [],
+              "author": "Laxmi Kant | KGP Talkie",
+              "authorUrl": "https://www.youtube.com/@KGPTalkie"
             }
           ]
         },
@@ -1006,6 +1020,17 @@
               "materials": [],
               "author": "Krish Naik",
               "authorUrl": "https://www.youtube.com/@krishnaik06"
+            },
+            {
+              "id": "langchain-agente-rag-cinco-passos",
+              "title": "Como CRIAR um Agente de IA RAG PERFEITO (5 passos)",
+              "description": "Aula em português. Mostra como estruturar um agente com recuperação de informação em Python, usando LangChain, LangGraph e Supabase. O exemplo antecede o LangChain v1.",
+              "durationSeconds": 2046,
+              "youtubeUrl": "https://www.youtube.com/watch?v=LZoLvV7p25A",
+              "materials": [],
+              "author": "Ronnald Hawk | Engenharia de IA",
+              "authorUrl": "https://www.youtube.com/@ronnaldhawk",
+              "creatorId": "ronnaldhawk"
             }
           ]
         }
@@ -1061,6 +1086,27 @@
               ],
               "author": "AI Career Lab",
               "authorUrl": "https://www.youtube.com/@AI_Career_Lab"
+            },
+            {
+              "id": "langgraph-agente-react-guia-pratico",
+              "title": "NOVA ERA dos Agentes de IA: SAIA do básico com Langgraph (Guia Prático)",
+              "description": "Aula em português do Brasil. Demonstra a construção de um agente ReAct com LangGraph, conectando o fluxo do agente ao uso de ferramentas.",
+              "durationSeconds": 1226,
+              "youtubeUrl": "https://www.youtube.com/watch?v=9bSzZ-9eUkM",
+              "materials": [],
+              "author": "Ronnald Hawk | Engenharia de IA",
+              "authorUrl": "https://www.youtube.com/@ronnaldhawk",
+              "creatorId": "ronnaldhawk"
+            },
+            {
+              "id": "langgraph-agente-react-vetores-sql",
+              "title": "Agentes de IA com Banco Vetorial e SQL no LangGraph: Arquitetura React Passo a Passo em Python",
+              "description": "Aula em português do Brasil. Aplica o padrão ReAct em Python para integrar ferramentas de consulta a um banco vetorial e a uma base SQL.",
+              "durationSeconds": 1782,
+              "youtubeUrl": "https://www.youtube.com/watch?v=q00IDGB0P9c",
+              "materials": [],
+              "author": "Gustavo Sacchi",
+              "authorUrl": "https://www.youtube.com/@guusacchi"
             }
           ]
         }
@@ -1111,11 +1157,257 @@
               "materials": [],
               "author": "LangChain",
               "authorUrl": "https://www.youtube.com/@LangChain"
+            },
+            {
+              "id": "langsmith-avaliacoes-automacoes-online",
+              "title": "Online Evals and Automations | Introduction to LangSmith (7/12)",
+              "description": "Aula em inglês. Configura avaliações sobre execuções em produção e encaminha resultados para revisão humana.",
+              "durationSeconds": 454,
+              "youtubeUrl": "https://www.youtube.com/watch?v=Y6Gi_gYnOAo",
+              "materials": [],
+              "author": "LangChain",
+              "authorUrl": "https://www.youtube.com/@LangChain"
+            },
+            {
+              "id": "langsmith-filas-anotacao",
+              "title": "Annotation Queues | Introduction to LangSmith (8/12)",
+              "description": "Aula em inglês. Mostra como rotular conversas em uma fila de anotação e comparar o julgamento humano com o avaliador automático.",
+              "durationSeconds": 389,
+              "youtubeUrl": "https://www.youtube.com/watch?v=LfdGwdUhGW4",
+              "materials": [],
+              "author": "LangChain",
+              "authorUrl": "https://www.youtube.com/@LangChain"
+            },
+            {
+              "id": "langsmith-oficina-avaliacao-kodekloud",
+              "title": "LangSmith Tutorial for Beginners",
+              "description": "Oficina em inglês. Constrói datasets de referência, implementa avaliadores em código e compara experimentos no LangSmith.",
+              "durationSeconds": 4046,
+              "youtubeUrl": "https://www.youtube.com/watch?v=XkekH2z94Fo",
+              "materials": [],
+              "author": "KodeKloud",
+              "authorUrl": "https://www.youtube.com/@KodeKloud"
             }
           ]
         }
       ],
       "cover": "assets/images/course-langsmith.png"
+    },
+    {
+      "id": "forward-deployed-engineer",
+      "title": "Forward Deployed Engineer (FDE) — IA em produção com o cliente",
+      "description": "Um cliente pede um chatbot. Como saber se essa é a solução certa? Acompanhe o trabalho de um FDE, da primeira conversa com a equipe até a decisão de ampliar um piloto de IA. Aprenda a integrar sistemas, medir resultados e preparar o cliente para operar a solução. Nível sugerido: Intermediário. Conhecimento básico de APIs REST, JSON e programação ajuda a acompanhar o projeto. Resultado esperado: demonstrar uma solução para um problema do cliente, defender escolhas técnicas com evidências e recomendar se o piloto deve avançar. Revisões opcionais: Agentes, LangChain, LangGraph e LangSmith. Acesso livre, sem conclusão prévia. Projeto: uma loja fictícia quer reduzir chamados de entrega. O copiloto consulta apenas pedidos autorizados em API simulada e uma política sintética; sugere resposta para revisão humana. Se faltar informação, encaminha para análise. Nunca envia mensagens nem altera pedidos.",
+      "modules": [
+        {
+          "id": "fde-modulo-01",
+          "title": "O trabalho de um FDE",
+          "lessons": [
+            {
+              "id": "fde-aula-01",
+              "title": "O que um FDE faz nas primeiras semanas com o cliente",
+              "description": "Vídeo original: What is a Forward-Deployed Engineer? | FDEs Explained. Autoria/canal: McKinsey & Company. Observe a descoberta nas primeiras semanas e a mudança do trabalho, com Holger Hürtgen, Martin Harrysson e Nick Robson. Aplique à divisão de responsabilidades na loja. Idioma original: Inglês. Legendas automáticas: pt e en. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real.",
+              "durationSeconds": 1059,
+              "youtubeUrl": "https://www.youtube.com/watch?v=g0xspPbCUDw",
+              "author": "McKinsey & Company",
+              "authorUrl": "https://www.youtube.com/@McKinsey",
+              "materials": []
+            },
+            {
+              "id": "fde-aula-02",
+              "title": "Como um FDE leva um projeto parado até a operação",
+              "description": "Vídeo original: A Day in the Life of a Forward Deployed Engineer. Autoria/canal: Analytics Vidhya. Observe o caso narrado de Priya e Arjun: dados inconsistentes, dependências e revisão humana. Identifique bloqueios equivalentes no atendimento. Idioma original: Inglês. Legendas automáticas: pt e en. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real. Prática do módulo proposta pelo IAFLIX: Liste as decisões que cabem ao FDE, ao responsável pelo atendimento e à equipe de tecnologia da loja. Escreva três perguntas que precisam de resposta antes de escolher a solução.",
+              "durationSeconds": 414,
+              "youtubeUrl": "https://www.youtube.com/watch?v=Kk3Vj0zP_OA",
+              "author": "Analytics Vidhya",
+              "authorUrl": "https://www.youtube.com/@Analyticsvidhya",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "id": "fde-modulo-02",
+          "title": "Entrevistas e escolha do problema",
+          "lessons": [
+            {
+              "id": "fde-aula-03",
+              "title": "Como entrevistar usuários sobre o trabalho que fazem",
+              "description": "Vídeo original: COMO FAZER ENTREVISTAS COM USUÁRIOS? DESIGN - BATE PAPO COM O DESIGNER ANDRÉ MARTINS - ENTREVISTA. Autoria/canal: uidesign. Observe as perguntas abertas e os cuidados da entrevista com André Martins e Caio Calderari. Reconstrua um chamado concreto antes de sugerir soluções. Idioma original: Português (variante não declarada nos metadados). Legendas automáticas: pt. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real.",
+              "durationSeconds": 2525,
+              "youtubeUrl": "https://www.youtube.com/watch?v=4XVnu-bdvQw",
+              "author": "uidesign",
+              "authorUrl": "https://www.youtube.com/@UIDesign",
+              "materials": []
+            },
+            {
+              "id": "fde-aula-04",
+              "title": "Como priorizar casos de uso de IA pelo valor para o negócio",
+              "description": "Vídeo original: IA sem estratégia é só hype: como usar GenAI para gerar valor real em produtos e negócios - TDC 2026. Autoria/canal: Mova Negócios. Observe como Bárbara Miranda conecta problemas, estratégia e valor. Priorize um gargalo mensurável em vez de aceitar o pedido de chatbot sem investigação. Idioma original: Português (variante não declarada nos metadados). Legendas automáticas: pt. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real. Prática do módulo proposta pelo IAFLIX: Peça ao atendente que reconstrua o último chamado de entrega atrasada. Mapeie as consultas, as decisões e o tempo gasto. Escolha um gargalo, uma métrica inicial e uma meta para o piloto.",
+              "durationSeconds": 2693,
+              "youtubeUrl": "https://www.youtube.com/watch?v=maVrep-fpMg",
+              "author": "Mova Negócios",
+              "authorUrl": "https://www.youtube.com/@movainovacaoenegocios",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "id": "fde-modulo-03",
+          "title": "Arquitetura e contrato de integração",
+          "lessons": [
+            {
+              "id": "fde-aula-05",
+              "title": "Quando usar um fluxo de regras e quando usar um agente",
+              "description": "Vídeo original: N8N + IA: Estamos todos usando agentes de IA de forma errada - Agentes de IA versus Workflows com IA. Autoria/canal: @odeusdaia. Observe a comparação didática de fluxo linear com agente. Os templates para membros não são necessários: desenhe seu próprio fluxo de consulta e decisão com dados sintéticos. Idioma original: Português (variante não declarada nos metadados). Legendas automáticas: pt. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real.",
+              "durationSeconds": 945,
+              "youtubeUrl": "https://www.youtube.com/watch?v=j84wN0zS8PE",
+              "author": "@odeusdaia",
+              "authorUrl": "https://www.youtube.com/@odeusdaia",
+              "materials": []
+            },
+            {
+              "id": "fde-aula-06",
+              "title": "Como definir o contrato de uma API antes de programar",
+              "description": "Vídeo original: API-first: escreva sua API antes de iniciar o desenvolvimento. Autoria/canal: Bernardo Lobato | bernas_dev. Observe o contrato antes do código, mocks e integração entre equipes. Defina respostas e erros da API simulada de pedidos. Idioma original: Português (variante não declarada nos metadados). Legendas automáticas: pt. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real. Prática do módulo proposta pelo IAFLIX: Compare uma consulta simples de status com uma resposta assistida por IA. Justifique onde o modelo agrega valor. Especifique a entrada, a resposta e os erros de GET /pedidos/{id}, incluindo acesso negado e serviço indisponível.",
+              "durationSeconds": 1227,
+              "youtubeUrl": "https://www.youtube.com/watch?v=jDcdffDtVbU",
+              "author": "Bernardo Lobato | bernas_dev",
+              "authorUrl": "https://www.youtube.com/@bernardo.lobato",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "id": "fde-modulo-04",
+          "title": "Protótipo com documentos e ferramentas",
+          "lessons": [
+            {
+              "id": "fde-aula-07",
+              "title": "Como buscar respostas em documentos internos usando RAG",
+              "description": "Vídeo original: Aula Completaça de Agentes RAG com tudo o que você precisa. Autoria/canal: Hashtag Programação. Observe a recuperação da política de RH em PDF. Para a loja, escreva sua própria política de entrega e separe documento recuperado de status do pedido. Idioma original: Português brasileiro. Legendas automáticas: pt. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real.",
+              "durationSeconds": 6992,
+              "youtubeUrl": "https://www.youtube.com/watch?v=XqG3RN6VzDw",
+              "author": "Hashtag Programação",
+              "authorUrl": "https://www.youtube.com/@HashtagProgramacao",
+              "materials": []
+            },
+            {
+              "id": "fde-aula-08",
+              "title": "Como um modelo chama ferramentas locais com Ollama",
+              "description": "Vídeo original: Fully local tool calling with Ollama. Autoria/canal: LangChain. Observe ferramentas locais e recuperação com LangGraph. Restrinja sua ferramenta a uma API simulada de pedidos autorizados; substitua busca web por documentos locais. Idioma original: Inglês. Legendas automáticas: en. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real. Prática do módulo proposta pelo IAFLIX: Monte um exemplo funcional que consulta o pedido e recupera a regra de entrega aplicável. A resposta deve distinguir o status obtido na API da orientação encontrada na política da loja. Teste um pedido sem previsão de entrega.",
+              "durationSeconds": 760,
+              "youtubeUrl": "https://www.youtube.com/watch?v=Nfk99Fz8H9k",
+              "author": "LangChain",
+              "authorUrl": "https://www.youtube.com/@LangChain",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "id": "fde-modulo-05",
+          "title": "Permissões e revisão humana",
+          "lessons": [
+            {
+              "id": "fde-aula-09",
+              "title": "Como limitar o acesso e a autonomia de agentes",
+              "description": "Vídeo original: Masterclass Criar agentes de IA: segurança, governança e objetivos. Autoria/canal: MATH. Observe permissões mínimas, limites e auditoria com Thiago Dutra e Lourenço de Paula. Não é necessário usar a MATH AI Platform: simule autorização por cliente antes de consultar pedidos. Idioma original: Português (variante não declarada nos metadados). Legendas automáticas: pt. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real.",
+              "durationSeconds": 4232,
+              "youtubeUrl": "https://www.youtube.com/watch?v=JnYtqSYODgY",
+              "author": "MATH",
+              "authorUrl": "https://www.youtube.com/@math-group",
+              "materials": []
+            },
+            {
+              "id": "fde-aula-10",
+              "title": "Como aprovar, editar ou recusar uma ação",
+              "description": "Vídeo original: Add a Human-in-the-Loop to Your LangChain Agent (Next.js + TypeScript Tutorial). Autoria/canal: LangChain. Observe pausas e revisão das chamadas. No exercício, aprovação, edição e recusa afetam apenas a sugestão: não habilite envio de mensagens nem alteração de pedidos. Idioma original: Inglês. Legendas automáticas: en. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real. Prática do módulo proposta pelo IAFLIX: Defina o que o copiloto pode consultar e o que exige decisão do atendente. Demonstre como impedir a leitura de um pedido de outro cliente e como revisar uma sugestão incorreta.",
+              "durationSeconds": 450,
+              "youtubeUrl": "https://www.youtube.com/watch?v=tdOeUVERukA",
+              "author": "LangChain",
+              "authorUrl": "https://www.youtube.com/@LangChain",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "id": "fde-modulo-06",
+          "title": "Avaliação e diagnóstico de falhas",
+          "lessons": [
+            {
+              "id": "fde-aula-11",
+              "title": "Como avaliar um agente com exemplos reais de uso",
+              "description": "Vídeo original: AI Evaluations Clearly Explained in 50 Minutes (Real Example) | Hamel Husain. Autoria/canal: Peter Yang. Observe Hamel Husain e Peter Yang analisando rastros e critérios binários. Crie uma planilha própria para os 20 casos sintéticos. Idioma original: Inglês. Legendas automáticas: en. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real.",
+              "durationSeconds": 3150,
+              "youtubeUrl": "https://www.youtube.com/watch?v=uiza7wp1KrE",
+              "author": "Peter Yang",
+              "authorUrl": "https://www.youtube.com/@PeterYangYT",
+              "materials": []
+            },
+            {
+              "id": "fde-aula-12",
+              "title": "Como investigar erros, latência e custo com rastreamento",
+              "description": "Vídeo original: Agent Observability Deep Dive Demo | Grafana Cloud. Autoria/canal: Grafana. Observe a investigação de conversas, ferramentas e avaliações com Ivana Hučková. Reproduza o diagnóstico com registros locais, sem contratar Grafana Cloud. Idioma original: Inglês. Legendas automáticas: pt-BR e en. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real. Prática do módulo proposta pelo IAFLIX: Crie 20 casos sintéticos com resultado esperado: 10 pedidos comuns, 4 sem previsão, 3 sem autorização e 3 com falha da API. Registre acertos, tempo de resposta, custo quando mensurável e motivo dos erros. Identifique se a falha veio da integração, da busca nos documentos ou do modelo.",
+              "durationSeconds": 567,
+              "youtubeUrl": "https://www.youtube.com/watch?v=rb7i8M8H3IY",
+              "author": "Grafana",
+              "authorUrl": "https://www.youtube.com/@Grafana",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "id": "fde-modulo-07",
+          "title": "Implantação gradual e adoção",
+          "lessons": [
+            {
+              "id": "fde-aula-13",
+              "title": "Como escolher entre implantação gradual, troca de ambiente e ativação por recurso",
+              "description": "Vídeo original: COMO FAZER DEPLOY DO JEITO CERTO | CI/CD | RACOELHO. Autoria/canal: Rafael Coelho. Observe Blue-Green, Canary e Feature Toggle. Compare risco, reversão e tamanho do grupo de atendentes no piloto. Idioma original: Português (variante não declarada nos metadados). Legendas automáticas: pt. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real.",
+              "durationSeconds": 611,
+              "youtubeUrl": "https://www.youtube.com/watch?v=ZpSLWDIoyp4",
+              "author": "Rafael Coelho",
+              "authorUrl": "https://www.youtube.com/@racoelhoo",
+              "materials": []
+            },
+            {
+              "id": "fde-aula-14",
+              "title": "Como preparar as equipes para adotar IA no trabalho",
+              "description": "Vídeo original: FIAP Meetup #103 - Gerenciamento de Mudanças para projetos de adoção de IA. Autoria/canal: FIAP. Observe gestão da mudança com Enock Godoy, Marco Bastoni, Paulo Moraes e Fabiano Sannino. Planeje treinamento e suporte; uso técnico não prova adoção. Idioma original: Português (variante não declarada nos metadados). Legendas automáticas: pt. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real. Prática do módulo proposta pelo IAFLIX: Planeje um piloto com um grupo de atendentes. Defina treinamento, suporte, coleta de feedback, responsável pela operação e condições de interrupção. Meça a adoção pela proporção de atendimentos elegíveis em que o copiloto foi usado.",
+              "durationSeconds": 6133,
+              "youtubeUrl": "https://www.youtube.com/watch?v=lrFAeuukbwc",
+              "author": "FIAP",
+              "authorUrl": "https://www.youtube.com/@FiapBrasil",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "id": "fde-modulo-08",
+          "title": "Demonstração, decisão e entrega ao cliente",
+          "lessons": [
+            {
+              "id": "fde-aula-15",
+              "title": "Como demonstrar software a partir dos critérios de aceite",
+              "description": "Vídeo original: How to demo your software work. Autoria/canal: Software Journal. Observe demonstração guiada por critérios de aceite e como lidar com perguntas sem resposta. Mostre também uma exceção na loja. Idioma original: Inglês. Legendas automáticas: en. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real.",
+              "durationSeconds": 263,
+              "youtubeUrl": "https://www.youtube.com/watch?v=CGIdtLWA8GA",
+              "author": "Software Journal",
+              "authorUrl": "https://www.youtube.com/@SoftwareJournal",
+              "materials": []
+            },
+            {
+              "id": "fde-aula-16",
+              "title": "O que projetos com clientes ensinam à equipe de produto",
+              "description": "Vídeo original: Colin Jarvis | Head of Forward Deployed Engineering at OpenAI: Trust. Product. Impact.. Autoria/canal: Altimeter Capital. Observe Colin Jarvis e Apoorv Agrawal discutindo confiança, avaliações e aprendizado de produto. Separe relatos dos convidados de evidências do seu piloto. Idioma original: Inglês. Legendas automáticas: en. Exercício IAFLIX: aplique ao caso da loja com dados sintéticos, API simulada e revisão humana. Se houver serviço pago, simule respostas e registre os passos localmente; isso não valida a qualidade de um modelo real. Prática do módulo proposta pelo IAFLIX: Prepare uma demonstração de cinco minutos. Mostre o fluxo anterior, um atendimento bem-sucedido e uma exceção. Compare resultados, recomende ampliar, ajustar ou interromper o piloto e entregue um guia curto de operação. Registre uma melhoria reutilizável para a equipe de produto. Metas didáticas: pelo menos 18 acertos em 20 casos, nenhuma exposição indevida nem promessa inventada e redução de 20% no tempo mediano de atendimento em casos comparáveis. Falha crítica impede expansão. Os 20 casos não autorizam implantação real. Sem medição suficiente, indique o que falta testar. Diferencie metas, simulações e resultados observados. As metas não bloqueiam o progresso no IAFLIX.",
+              "durationSeconds": 2405,
+              "youtubeUrl": "https://www.youtube.com/watch?v=cBD7_R-Cizg",
+              "author": "Altimeter Capital",
+              "authorUrl": "https://www.youtube.com/@AltimeterCapital",
+              "materials": []
+            }
+          ]
+        }
+      ],
+      "cover": "assets/images/course-forward-deployed-engineer.png"
     }
   ],
   "tracks": [
@@ -1161,7 +1453,8 @@
         "arvore-decisao",
         "langchain",
         "langgraph",
-        "langsmith"
+        "langsmith",
+        "forward-deployed-engineer"
       ]
     },
     {

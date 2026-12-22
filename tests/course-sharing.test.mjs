@@ -25,7 +25,7 @@ test('build gera HTML público e metadados completos para cada curso do catálog
     for (const course of catalog.courses) {
       const html = await readFile(join(directory, course.id, 'index.html'), 'utf8');
       assert.ok(html.includes(`<meta property="og:url" content="${courseShareUrl(course.id)}">`));
-      assert.ok(html.includes(`https://iaflix.vercel.app/assets/images/social/course-${course.id}-v1.jpg`));
+      assert.ok(html.includes(`https://iaflix.vercel.app/assets/images/social/course-${course.id}-v2.jpg`));
       for (const field of ['og:title', 'og:description', 'og:image', 'og:image:type', 'og:image:width', 'og:image:height', 'og:image:alt']) assert.ok(html.includes(`property="${field}"`));
       assert.ok(html.includes('content="1200"'));
       assert.ok(html.includes('content="630"'));

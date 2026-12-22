@@ -1,0 +1,46 @@
+npm notice run test
+npm notice run node --test tests/*.test.mjs
+✔ transporte administrativo preserva cookies, payload e erros sem depender do DOM (34.683563ms)
+▶ backend: sessão, autorização, CAS e publicação sem rede real
+  ✔ configuração incompleta e proteção não ativada falham fechadas (1.703185ms)
+  ✔ login exige origem exata, JSON e senha correta (46.089056ms)
+  ✔ autorização rejeita anônimo, adulteração, expiração e papel incorreto (0.960621ms)
+  ✔ rascunho persiste compartilhado sem aparecer no público (22.324122ms)
+  ✔ validação e CSRF impedem escritas inválidas (2.40454ms)
+  ✔ rascunho vazio não publica; métodos e revisão inválidos são recusados (1.846143ms)
+  ✔ publicação atômica e conflitos preservam snapshot (5.06488ms)
+  ✔ storage público, corrompido ou falho não usa bootstrap silencioso (0.696416ms)
+  ✔ utilitários hash/seed validam entrada e não sobrescrevem arquivo existente (161.315158ms)
+✔ backend: sessão, autorização, CAS e publicação sem rede real (284.989857ms)
+✔ links de curso e WhatsApp usam URLs absolutas sem hash (1.619217ms)
+✔ build gera HTML público e metadados completos para cada curso do catálogo (28.036556ms)
+✔ HTML estático escapa conteúdo editorial e rejeita IDs fora do contrato (0.630032ms)
+✔ servidor local serve páginas por curso sem JavaScript com MIME HTML (27.632609ms)
+✔ todos os cursos preservam capa original do catálogo em PNG de 1200 por 630 (7.222777ms)
+✔ marca pública IAFLIX aparece no HTML, logo, catálogo e compartilhamento (1.001298ms)
+✔ servidor serve somente public e recusa métodos de escrita em arquivos (42.39656ms)
+✔ catálogo preserva texto como dados, curso independente e referências em caminhos (3.824142ms)
+✔ catálogo rejeita versão, campos desconhecidos, duplicatas e referências quebradas (0.982042ms)
+✔ URLs YouTube usam hosts exatos e ID sem repassar parâmetros extras (0.485801ms)
+✔ indicações de canais são opcionais e rejeitam destinos inseguros e IDs duplicados (0.893095ms)
+✔ rotas vinculam aula ao curso e rejeitam formatos malformados (0.920477ms)
+✔ rota explicativa do progresso aceita seções conhecidas e rejeita variações (0.234039ms)
+✔ progresso persiste reversão e preserva IDs removidos do catálogo (0.471795ms)
+✔ registro corrompido não é sobrescrito sem autorização explícita (0.734548ms)
+✔ falha de escrita mantém conclusão na sessão sem prometer persistência (0.429786ms)
+✔ cursos em preparação são explícitos e não simulam aulas publicadas (1.72758ms)
+✔ aulas aceitam campos de autoria e rejeitam valores inválidos (0.523592ms)
+✔ lessonAuthor resolve autoria explícita, por criador, por material ou fallback (0.405741ms)
+✔ catálogo publicado atende meta de >= 10 aulas por assunto em foco, sem vídeos duplicados e com autoria vinculada (4.145505ms)
+✔ fontes externas aceitam post do X e Vimeo público com destinos controlados (0.683302ms)
+✔ manifest único e ícones de instalação válidos na home e cursos (13.667466ms)
+✔ manifest servido com MIME próprio (29.746944ms)
+✔ home e cursos entregam metadados no HTML e imagem social abaixo de 600 KB (21.036596ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 439.346322
