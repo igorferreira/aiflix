@@ -4,7 +4,7 @@
     {
       "id": "introducao-ia",
       "title": "Introdução à inteligência artificial",
-      "description": "Primeiro contato com a sequência de aulas de inteligência artificial do autor. Curadoria IAFLIX: aula externa de Diogo Cortiz, publicada originalmente na série Curso de Inteligência Artificial para todos. Este recorte contém um módulo e uma aula; não representa o curso completo do autor. Vídeo gratuito com autoria preservada.",
+      "description": "Conheça os conceitos básicos de IA e dê os primeiros passos no tema.",
       "modules": [
         {
           "id": "introducao-ia-modulo",
@@ -37,7 +37,7 @@
     {
       "id": "regressao-linear",
       "title": "Regressão linear",
-      "description": "Recorte dedicado à regressão linear. Familiaridade com matemática básica pode ajudar; acesso livre. Curadoria IAFLIX: aula externa de Diogo Cortiz, publicada originalmente na série Curso de Inteligência Artificial para todos. Este recorte contém um módulo e uma aula; não representa o curso completo do autor. Vídeo gratuito com autoria preservada.",
+      "description": "Entenda como relacionar variáveis e usar dados para estimar valores.",
       "modules": [
         {
           "id": "regressao-linear-modulo",
@@ -70,7 +70,7 @@
     {
       "id": "arvore-decisao",
       "title": "Árvore de decisão",
-      "description": "Recorte dedicado à árvore de decisão. Conceitos básicos de dados podem ajudar; acesso livre. Curadoria IAFLIX: aula externa de Diogo Cortiz, publicada originalmente na série Curso de Inteligência Artificial para todos. Este recorte contém um módulo e uma aula; não representa o curso completo do autor. Vídeo gratuito com autoria preservada.",
+      "description": "Aprenda como modelos organizam regras e decisões para classificar dados.",
       "modules": [
         {
           "id": "arvore-decisao-modulo",
@@ -103,7 +103,7 @@
     {
       "id": "harness",
       "title": "Harness",
-      "description": "Curadoria IAFLIX com vídeos públicos dos YouTubers indicados sobre fundamentos de harness, ambientes de execução, ferramentas de codificação agêntica e roteamento de modelos.",
+      "description": "Conheça as estruturas que conectam modelos, ferramentas e ambientes de execução de agentes.",
       "modules": [
         {
           "id": "harness-fundamentos-modulo",
@@ -325,7 +325,7 @@
     {
       "id": "gerencia-contexto",
       "title": "Gerência de contexto",
-      "description": "Curadoria IAFLIX com vídeos públicos dos YouTubers indicados sobre engenharia de contexto, Spec-Driven Development, arquivos de regras, organização de projetos e economia de tokens.",
+      "description": "Organize instruções, documentos e regras para orientar a IA e reduzir o desperdício de tokens.",
       "modules": [
         {
           "id": "gerencia-contexto-sdd-modulo",
@@ -543,7 +543,7 @@
     {
       "id": "memoria-ia",
       "title": "Memória",
-      "description": "Curadoria IAFLIX com vídeos públicos dos YouTubers indicados sobre memória persistente entre sessões, grafos de conhecimento, RAG em produção, Agentic RAG e segundo cérebro para agentes.",
+      "description": "Explore memória persistente, RAG e grafos de conhecimento para agentes que recuperam informações entre sessões.",
       "modules": [
         {
           "id": "memoria-ia-persistencia-modulo",
@@ -761,7 +761,7 @@
     {
       "id": "agentes-ia",
       "title": "Agentes",
-      "description": "Curadoria IAFLIX com vídeos públicos dos YouTubers indicados sobre skills, MCPs, guardrails, assistentes pessoais com controle de computador e automação com agentes.",
+      "description": "Entenda como combinar ferramentas, skills, MCP e limites de segurança para automatizar tarefas com IA.",
       "modules": [
         {
           "id": "agentes-ia-arquitetura-modulo",
@@ -979,7 +979,7 @@
     {
       "id": "langchain",
       "title": "LangChain",
-      "description": "Aprenda a combinar modelos e ferramentas e a construir agentes com LangChain v1. Curadoria IAFLIX com aulas em inglês e português.",
+      "description": "Aprenda a conectar modelos, dados e ferramentas para construir aplicações e agentes de IA.",
       "modules": [
         {
           "id": "langchain-fundamentos",
@@ -1040,7 +1040,7 @@
     {
       "id": "langgraph",
       "title": "LangGraph",
-      "description": "Modele fluxos com estado, nós e decisões usando LangGraph. Curadoria IAFLIX com aulas em português e inglês.",
+      "description": "Organize agentes em fluxos com estado, etapas e decisões para controlar sua execução.",
       "modules": [
         {
           "id": "langgraph-fundamentos",
@@ -1116,7 +1116,7 @@
     {
       "id": "langsmith",
       "title": "LangSmith",
-      "description": "Acompanhe execuções de aplicações de IA e avalie seus resultados com LangSmith. Curadoria IAFLIX com aulas em inglês.",
+      "description": "Acompanhe execuções, investigue falhas e avalie os resultados das suas aplicações de IA.",
       "modules": [
         {
           "id": "langsmith-rastreamento",
@@ -1196,7 +1196,7 @@
     {
       "id": "forward-deployed-engineer",
       "title": "Forward Deployed Engineer (FDE) — IA em produção com o cliente",
-      "description": "Um cliente pede um chatbot. Como saber se essa é a solução certa? Acompanhe o trabalho de um FDE, da primeira conversa com a equipe até a decisão de ampliar um piloto de IA. Aprenda a integrar sistemas, medir resultados e preparar o cliente para operar a solução. Nível sugerido: Intermediário. Conhecimento básico de APIs REST, JSON e programação ajuda a acompanhar o projeto. Resultado esperado: demonstrar uma solução para um problema do cliente, defender escolhas técnicas com evidências e recomendar se o piloto deve avançar. Revisões opcionais: Agentes, LangChain, LangGraph e LangSmith. Acesso livre, sem conclusão prévia. Projeto: uma loja fictícia quer reduzir chamados de entrega. O copiloto consulta apenas pedidos autorizados em API simulada e uma política sintética; sugere resposta para revisão humana. Se faltar informação, encaminha para análise. Nunca envia mensagens nem altera pedidos.",
+      "description": "Transforme um problema do cliente em um piloto de IA, da descoberta à integração e avaliação dos resultados.",
       "modules": [
         {
           "id": "fde-modulo-01",
