@@ -1,6 +1,6 @@
 :root { color-scheme: dark; font-family: 'Segoe UI', Arial, sans-serif; color: #f4f3f7; background: #111; --accent: #ff8d94; --muted: #c0bdbd; --line: #454141; }
 * { box-sizing: border-box; }
-body { margin: 0; }
+body { margin: 0; overflow-wrap: anywhere; }
 a { color: var(--accent); text-underline-offset: 4px; }
 a:hover { color: #fff; }
 button, input, textarea, select { font: inherit; }
@@ -32,7 +32,8 @@ section { margin-block: 32px; min-width: 0; }
 .course-card h3 { font-size: 19px; margin-top: 16px; margin-bottom: 10px; }
 .course-card h3 a { color: #f4f3f7; text-decoration: none; }
 .course-card h3 a:hover { text-decoration: underline; }
-.cover { display: block; aspect-ratio: 16 / 9; width: 100%; object-fit: cover; }
+.cover, .course-overview-cover { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: contain; }
+main > .cover, .course-overview-cover { max-width: 860px; border-radius: 8px; }
 .course-card p { font-size: 14px; line-height: 1.55; }
 .course-card > p:not(.meta) { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .meta { font-size: 14px; color: #d2c6c8; }
@@ -97,7 +98,6 @@ footer p, footer li { font-size: 13px; }
 .share-actions { margin-block: 22px 28px; gap: 10px; }
 .share-actions button, .share-actions .button { font-size: 14px; }
 .direct-course-link { padding: 12px 6px; font-size: 14px; }
-.course-overview-cover { display: block; width: 100%; max-width: 860px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
 @media (max-width: 420px) { .share-actions { align-items: stretch; } .share-actions .button { width: 100%; } }
 
 /* Headings receive route focus for assistive technology; controls keep their visible keyboard focus. */

@@ -355,3 +355,17 @@ YT-RANK — Estado atual: a conexão da primeira conta permitiu leitura real do 
 | LANG-09 | Revisar cadastro e evidências de QA | Aprovada localmente | devsquad-reviewer (executou) | LANG-08 | Catálogo válido, entradas anteriores idênticas às do checkout externo, seis capas 1200 × 630 e 34/34 testes |
 
 Em 01/12/2026, a curadoria confirmou título, autoria, duração e link original dos oito vídeos, além de `playabilityStatus=OK` e `playableInEmbed=true` nas páginas públicas do YouTube. Sete aulas estão em inglês e uma em português do Brasil. Os metadados completos constam em `public/data/catalog.json`. A evidência do YouTube confirma a elegibilidade de incorporação. QA confirmou reprodução no IAFLIX local. O Tech Lead também verificou e incluiu o guia independente da oficina de LangGraph após a revisão. O guia cita o vídeo original e os 34 testes passaram após a inclusão. Publicação não executada.
+
+## Responsividade das capas de curso — 23/12/2026
+
+| ID | Requisito | Status | Agente responsável | Dependência | Evidência |
+|---|---|---|---|---|---|
+| IMG-RESP-01 | Preservar a imagem completa nos cartões e nas páginas internas em celular, tablet e desktop | Concluída localmente | devsquad-lead (executou) | Capas existentes de 1200 × 630 | `public/styles.css` mantém 1200:630 e ajusta a capa ao espaço disponível. `tests/qa-thumbnails.mjs` passou em Chrome a 390, 768 e 1440 px nos 11 cartões e nas duas rotas de cada curso. Build gerou 11 páginas. |
+
+## Contraste e leitura do catálogo — 23/12/2026
+
+| ID | Requisito | Status | Agente responsável | Dependência | Evidência |
+|---|---|---|---|---|---|
+| IMG-RESP-02 | Auditar contraste, leitura, imagens e foco em celular, tablet e desktop | Concluída localmente | devsquad-lead (executou) | IMG-RESP-01 | Preview do Chromium a 390, 768 e 1440 px. Por largura, 105 rotas verificadas, incluindo home, 11 cursos internos, 11 páginas compartilháveis e 82 aulas. Menor contraste medido de 5,66:1 em texto normal e 15,83:1 em texto grande. Botão primário em hover com 4,61:1 a partir dos valores CSS. Foco com contorno visível nos links, botões e controles de expansão avaliados. |
+
+O texto a 200% reproduziu overflow de 21 px na página compartilhável de Harness a 390 px. A quebra de palavras no CSS eliminou o problema, e as 315 verificações de rota e largura passaram com os tamanhos de fonte duplicados. Os resumos da home mantêm sua apresentação compacta e apontam para páginas completas. O escopo visual é o conteúdo do IAFLIX na página principal, incluindo a moldura do player. O conteúdo dentro do iframe externo pertence ao YouTube.
