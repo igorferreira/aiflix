@@ -369,3 +369,8 @@ Em 01/12/2026, a curadoria confirmou título, autoria, duração e link original
 | IMG-RESP-02 | Auditar contraste, leitura, imagens e foco em celular, tablet e desktop | Concluída localmente | devsquad-lead (executou) | IMG-RESP-01 | Preview do Chromium a 390, 768 e 1440 px. Por largura, 105 rotas verificadas, incluindo home, 11 cursos internos, 11 páginas compartilháveis e 82 aulas. Menor contraste medido de 5,66:1 em texto normal e 15,83:1 em texto grande. Botão primário em hover com 4,61:1 a partir dos valores CSS. Foco com contorno visível nos links, botões e controles de expansão avaliados. |
 
 O texto a 200% reproduziu overflow de 21 px na página compartilhável de Harness a 390 px. A quebra de palavras no CSS eliminou o problema, e as 315 verificações de rota e largura passaram com os tamanhos de fonte duplicados. Os resumos da home mantêm sua apresentação compacta e apontam para páginas completas. O escopo visual é o conteúdo do IAFLIX na página principal, incluindo a moldura do player. O conteúdo dentro do iframe externo pertence ao YouTube.
+
+
+### Publicação da auditoria — 23/12/2026
+
+IMG-RESP-01 e auditoria de contraste/textos publicadas por root. Commit `3000759`, deployment `dpl_8nDiczmXscRWqZQnWUEkfamw2pGC` READY e alias `https://iaflix.vercel.app` atualizado. CSS remoto idêntico ao local, 11 páginas e 11 imagens sociais HTTP 200; caso de fonte ampliada confirmado nas três larguras. Evidência: `docs/evidencias/auditoria-layout-2026-12-23/README.md`.
